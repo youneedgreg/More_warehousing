@@ -1,0 +1,1021 @@
+order_id,customer_id,customer_name,product,category,quantity,unit_price,order_date,region,payment_method,shipping_cost,customer_email
+ORD009001,CUST9351,David Reed,Monitor,Accessories,1.0,489.75,2024-10-01,West,Bank Transfer,33.79,ubailey@example.org
+ORD009002,CUST4685,Nancy Perez,Printer,Audio,1.0,1105.99,2024-10-12,East,PayPal,15.48,andrewlopez@example.net
+ORD009003,CUST1377,Gabriel Hunter,Router,Storage,7.0,1030.91,2024-09-08,east,Debit Card,38.67,meghan03@example.org
+ORD009004,CUST8856,Debbie Smith,Monitor,Computing,5.0,1966.17,2024-09-04,South,Debit Card,41.33,stephaniegarcia@example.com
+ORD009005,CUST5484,Tracy Diaz,Laptop,Storage,4.0,1549.38,2024-10-05,North,Debit Card,6.7,myersnancy@example.org
+ORD009006,CUST2549,Jerry Kennedy,USB Cable,Storage,5.0,1877.64,2024-09-30,Central,Cash,18.87,jennifer67@example.org
+ORD009007,CUST3967,Kylie Anderson,Router,Computing,3.0,1162.66,2024-09-09,Central,Bank Transfer,49.0,carlajuarez@example.com
+ORD009008,CUST7290,Cody Sharp,Keyboard,Audio,1.0,1479.75,2024-09-28,North,Credit Card,13.0,daniel50@example.com
+ORD009009,CUST8932,Richard Castillo,Headphones,Storage,9.0,1791.82,2024-09-12,West,Credit Card,13.23,poolechris@example.net
+ORD009010,CUST8105,Denise Jones,USB Cable,Audio,5.0,97.47,2024-10-02,Central,Bank Transfer,31.61,marysantiago@example.org
+ORD009011,CUST5888,Charles Evans,Headphones,Storage,6.0,1832.24,2024-09-19,South,Cash,20.22,ryan54@example.com
+ORD009012,CUST3051,Jeremy Barber,USB Cable,Computing,,436.14,2024-09-12,South,Debit Card,34.57,rrichardson@example.net
+ORD009013,CUST2629,Michele Griffin,USB Cable,Electronics,6.0,1414.74,2024-09-14,South,PayPal,16.82,olivia76@example.org
+ORD009014,CUST6328,Lydia Bentley,Hard Drive,Audio,3.0,1550.3,2024-09-08,Central,Cash,24.17,colemanashley@example.org
+ORD009015,CUST2040,Joseph Boyle,Router,Storage,8.0,232.89,2024-10-02,South,Debit Card,49.93,kimberly67@example.org
+ORD009016,CUST9806,Robert Brennan,Router,Electronics,2.0,1906.94,2024-09-14,South,Credit Card,21.8,rsmith@example.org
+ORD009017,CUST4029,James George,Headphones,Electronics,7.0,1854.28,2024-10-02,West,Bank Transfer,8.88,mannthomas@example.org
+ORD009018,CUST7640,Cheryl Armstrong,Speaker,Electronics,6.0,1314.62,2024-09-30,north,Bank Transfer,38.41,mwilcox@example.org
+ORD009019,CUST1323,Tyler Thomas,Smartphone,Computing,2.0,324.16,2024-09-17,Central,Debit Card,31.49,fturner@example.com
+ORD009020,CUST7451,Susan Brown,Speaker,Computing,4.0,1139.03,2024-09-01,North,Cash,25.01,laurenlopez@example.com
+ORD009021,CUST9788,Megan Reyes DDS,Mouse,Computing,3.0,698.77,2024-10-05,South,Debit Card,45.89,carterangela@example.net
+ORD009022,CUST9684,Pamela Reed,Printer,Computing,1.0,1862.63,2024-09-04,West,Cash,11.6,andrew82@example.net
+ORD009023,CUST9004,Michael Juarez,Hard Drive,Audio,3.0,822.79,2024-09-16,North,Credit Card,27.04,carralejandro@example.org
+ORD009024,CUST2047,Anthony Maddox,USB Cable,Storage,7.0,1392.39,2024-09-09,east,Bank Transfer,13.63,jacksonjohn@example.net
+ORD009025,CUST9501,Kelli Holloway PhD,Smartphone,Audio,6.0,1279.83,2024-10-05,Central,Cash,8.76,smithsandra@example.org
+ORD009026,CUST9830,Lynn Allen,Tablet,Electronics,3.0,553.68,2024-10-06,South,Credit Card,24.91,westjesse@example.com
+ORD009027,CUST3033,Steven Love,Printer,Storage,2.0,1078.42,2024-10-04,South,PayPal,47.63,kevinatkins@example.net
+ORD009028,CUST4399,Joseph James,Printer,Storage,6.0,829.39,2024-09-26,East,Debit Card,37.49,hendersonaaron@example.net
+ORD009029,CUST2922,Natasha Hutchinson,Smartwatch,Electronics,7.0,759.25,2024-09-01,South,Cash,15.55,ehouston@example.net
+ORD009030,CUST3960,Jesse Brown,USB Cable,Accessories,,1730.18,2024-09-03,North,Debit Card,25.82,mthompson@example.com
+ORD009031,CUST3948,Laura Rogers,Laptop,Storage,7.0,293.27,2024-10-06,South,Debit Card,40.89,lopezleonard@example.net
+ORD009032,CUST1087,Brianna Li,Hard Drive,Audio,3.0,830.21,2024-10-10,North,Bank Transfer,13.79,amy82@example.net
+ORD009033,CUST8327,Adam Ortiz,Printer,Storage,6.0,29.39,2024-09-21,North,Debit Card,14.17,jacksonjohnny@example.com
+ORD009034,CUST6149,Eric Mason,Monitor,Electronics,5.0,535.58,2024-09-13,Central,PayPal,13.15,courtney39@example.net
+ORD009035,CUST3015,Veronica Smith,Charger,Electronics,1.0,,2024-10-11,Central,Bank Transfer,32.33,jroberts@example.com
+ORD009036,CUST1641,Jennifer Norris,Camera,Audio,9.0,189.63,2024-09-26,Central,Debit Card,6.3,uvasquez@example.net
+ORD009037,CUST3110,Renee Jordan DVM,Headphones,Electronics,4.0,554.01,2024-09-20,Central,PayPal,31.44,albertgates@example.org
+ORD009038,CUST4378,Sergio Hull,USB Cable,Storage,5.0,1762.36,2024-09-06,East,Cash,42.14,hilljamie@example.org
+ORD009039,CUST3641,Wendy Ho,USB Cable,Computing,3.0,1388.59,2024-10-01,East,Credit Card,40.22,johndavis@example.net
+ORD009040,CUST2438,Joshua Willis,Tablet,Audio,7.0,155.44,2024-09-16,West,PayPal,35.01,jonesbrittney@example.net
+ORD009041,CUST5206,Emily Mosley,Speaker,Electronics,4.0,1984.87,2024-09-22,North,Cash,14.88,osnow@example.net
+ORD009042,CUST1573,Miranda Cox,Router,Accessories,4.0,1891.15,2024-10-02,West,Cash,41.74,derrickowens@example.org
+ORD009043,CUST2386,Charles Vasquez,Hard Drive,Accessories,9.0,297.1,2024-09-23,East,Cash,48.09,matthewgarcia@example.net
+ORD009044,CUST3043,Mary Gordon,Camera,Computing,3.0,1844.98,2024-10-09,West,Credit Card,13.27,james14@example.com
+ORD009045,CUST9292,Megan Cummings,Keyboard,Storage,5.0,1107.08,2024-09-29,North,Debit Card,45.96,paul97@example.net
+ORD009046,CUST5891,Jamie Aguirre,Smartphone,Computing,,1859.88,2024-09-29,Central,Debit Card,43.38,johnmorgan@example.org
+ORD009047,CUST6956,Katrina Moore,Camera,Storage,2.0,1936.6,2024-09-11,South,Debit Card,49.07,frostsarah@example.net
+ORD009048,CUST9919,Katherine Logan,Mouse,Accessories,6.0,1392.02,2024-10-14,East,PayPal,19.37,kelly46@example.net
+ORD009049,CUST3811,Jennifer Grant,Laptop,Electronics,8.0,593.92,2024-10-12,North,Credit Card,47.03,evansalicia@example.com
+ORD009050,CUST7931,John Johns,Headphones,Computing,5.0,1850.51,2024-10-03,South,Bank Transfer,13.08,sgonzalez@example.com
+ORD009051,CUST1001,Preston Jones,Headphones,Electronics,2.0,1153.77,2024-09-09,East,Credit Card,12.88,cervantesryan@example.net
+ORD009052,CUST5068,Thomas Williams,Keyboard,Accessories,5.0,693.61,2024-09-14,North,Bank Transfer,9.81,rodriguezmaria@example.com
+ORD009053,CUST5925,Megan Lane,Keyboard,Storage,6.0,928.71,2024-09-20,East,Cash,24.25,brownamy@example.com
+ORD009054,CUST1756,Matthew Walker,Monitor,Electronics,1.0,,2024-10-05,North,Debit Card,5.55,crichardson@example.com
+ORD009055,CUST9510,Patricia Thomas,Charger,Accessories,3.0,1871.61,2024-10-01,East,Bank Transfer,22.16,sara02@example.org
+ORD009056,CUST5807,Omar Jackson,Monitor,Audio,7.0,1642.54,2024-10-02,East,Debit Card,33.17,richard41@example.com
+ORD009057,CUST9750,Robert Smith,Printer,Computing,9.0,78.24,2024-09-20,Central,Credit Card,8.52,ruizdaniel@example.com
+ORD009058,CUST8289,Angel Farmer,Smartwatch,Storage,8.0,35.54,2024-10-04,North,Debit Card,41.83,christopheresparza@example.com
+ORD009059,CUST3291,Dr. Andrew Cunningham,Printer,Storage,4.0,153.63,2024-09-13,west,Debit Card,18.17,john13@example.com
+ORD009060,CUST9035,David Barber MD,Tablet,Audio,6.0,1227.0,2024-09-30,South,PayPal,7.09,hunterjenna@example.net
+ORD009061,CUST6127,Mr. Jeffrey Clark,Hard Drive,Computing,9.0,1631.92,2024-10-12,East,Bank Transfer,21.86,kgraves@example.org
+ORD009062,CUST9563,Wanda Haney,Mouse,Electronics,7.0,1037.65,2024-09-09,central,PayPal,11.23,cherylbrown@example.net
+ORD009063,CUST6769,Marcus Griffith,Charger,Accessories,2.0,1076.88,2024-09-26,West,Credit Card,40.79,alexanderamber@example.com
+ORD009064,CUST9818,Eric Moses,Smartwatch,Accessories,6.0,492.99,2024-09-29,East,Cash,20.03,chelsea91@example.net
+ORD009065,CUST9365,David Stephens,Mouse,Electronics,8.0,927.23,2024-09-22,North,Cash,10.27,willieleonard@example.org
+ORD009066,CUST4438,Jessica Flores,Speaker,Electronics,1.0,525.57,2024-09-10,South,Debit Card,25.41,normansteven@example.net
+ORD009067,CUST2622,Steve Smith,Hard Drive,Computing,1.0,559.63,2024-10-08,West,Cash,25.34,oyates@example.net
+ORD009068,CUST1732,Cheryl Mckenzie,Monitor,Audio,1.0,792.05,2024-09-26,South,PayPal,17.4,joseburch@example.net
+ORD009069,CUST4884,Shelly Johnson,Monitor,Accessories,4.0,110.32,2024-09-30,East,Debit Card,19.71,rhernandez@example.com
+ORD009070,CUST1601,Jeffrey Houston,Smartphone,Audio,2.0,1910.63,2024-10-02,Central,Debit Card,39.6,griffithdavid@example.net
+ORD009071,CUST4081,Brian Jones DVM,Speaker,Computing,7.0,1829.89,2024-09-28,West,Bank Transfer,33.74,jonesrobert@example.com
+ORD009072,CUST3321,Kristina Hawkins,Headphones,Electronics,4.0,1595.78,2024-09-29,East,Debit Card,14.66,youngtina@example.net
+ORD009073,CUST5910,Sherry Williams,Headphones,Accessories,7.0,1143.92,2024-09-20,East,Cash,47.67,hubervictor@example.com
+ORD009074,CUST4526,Ross Phillips,Hard Drive,Audio,2.0,1629.03,2024-09-25,South,Bank Transfer,18.71,cranecolin@example.com
+ORD009075,CUST3198,Amy Bennett,Keyboard,Storage,3.0,1948.68,2024-09-01,Central,PayPal,29.0,jenningsryan@example.org
+ORD009076,CUST4539,Cory Adams,Speaker,Accessories,1.0,578.62,2024-09-06,West,Cash,30.7,kevindouglas@example.org
+ORD009077,CUST6882,Matthew Graham,Router,Storage,9.0,738.71,2024-09-09,South,Cash,14.61,hunterrandall@example.org
+ORD009078,CUST5544,Dr. Laura Turner DDS,Smartwatch,Storage,6.0,1462.42,2024-10-05,South,Cash,18.11,rharding@example.com
+ORD009079,CUST3105,Bianca Rivera,USB Cable,Storage,7.0,1291.43,2024-09-21,east,PayPal,26.63,nicholas25@example.org
+ORD009080,CUST7914,Sarah Fletcher,Smartwatch,Storage,4.0,1652.43,2024-09-19,East,Bank Transfer,16.53,bgreen@example.org
+ORD009081,CUST2218,Katherine Wood,Speaker,Accessories,4.0,704.4,2024-09-28,East,Bank Transfer,18.75,elliottmary@example.net
+ORD009082,CUST5177,Ronald Munoz,Router,Storage,8.0,632.13,2024-10-06,North,Cash,32.59,sherridaniels@example.org
+ORD009083,CUST5270,Julie Henson,USB Cable,Accessories,1.0,1177.46,2024-09-30,West,Debit Card,38.02,ashley01@example.com
+ORD009084,CUST7255,Vincent Hernandez,Hard Drive,Electronics,7.0,305.37,2024-09-10,West,Debit Card,41.04,annette07@example.org
+ORD009085,CUST3675,Julie Salazar,Keyboard,Audio,4.0,94.51,2024-10-11,Central,Cash,10.48,michaelmurphy@example.org
+ORD009086,CUST7554,Mr. James Sanchez,Camera,Audio,4.0,500.36,2024-09-03,north,Debit Card,38.16,sjones@example.net
+ORD009087,CUST8472,Timothy Barker,Mouse,Audio,8.0,330.11,2024-09-02,Central,PayPal,47.14,marksjustin@example.net
+ORD009088,CUST2364,Emma Dillon,Speaker,Electronics,6.0,29.23,2024-09-16,central,Bank Transfer,31.13,oflores@example.com
+ORD009089,CUST5164,Juan Blankenship,Hard Drive,Audio,5.0,1559.56,2024-09-16,North,PayPal,32.21,sharris@example.org
+ORD009090,CUST7968,Anthony Drake,USB Cable,Electronics,9.0,1093.72,2024-09-22,North,Cash,47.99,cannondavid@example.com
+ORD009091,CUST3346,Anthony Pham,Headphones,Computing,2.0,1343.19,2024-09-20,North,Debit Card,44.12,lsmith@example.com
+ORD009092,CUST9780,Jennifer Robinson MD,Keyboard,Accessories,7.0,339.48,2024-09-14,Central,Cash,30.1,maldonadowendy@example.org
+ORD009093,CUST4338,Walter Patterson,Monitor,Computing,2.0,525.27,2024-10-14,West,PayPal,39.46,joshua98@example.net
+ORD009094,CUST2156,Erin Pratt,Keyboard,Electronics,5.0,135.25,2024-10-09,Central,Bank Transfer,13.14,richard10@example.org
+ORD009095,CUST5413,Deanna Cooper,Smartwatch,Storage,3.0,1994.98,2024-09-09,South,Credit Card,23.59,kennethmartinez@example.org
+ORD009096,CUST4156,Mark Brewer,Printer,Electronics,9.0,220.51,2024-10-06,East,Cash,37.19,jamesfowler@example.org
+ORD009097,CUST7097,Dillon Glenn,Router,Accessories,6.0,195.27,2024-09-14,West,Cash,17.99,danielalvarez@example.net
+ORD009098,CUST9379,Dale Harvey,Laptop,Computing,6.0,1234.5,2024-10-01,South,Cash,25.43,drewhamilton@example.net
+ORD009099,CUST3687,Jo Holland,Charger,Electronics,-3.0,674.45,2024-09-14,West,Cash,12.77,millerjill@example.com
+ORD009100,CUST7876,Brandi Johnson,Monitor,Accessories,9.0,1776.95,2024-09-15,South,Bank Transfer,45.4,mayspaul@example.net
+ORD009101,CUST3514,William Hernandez,Router,Storage,7.0,1665.72,2024-09-07,East,Bank Transfer,45.31,hwade@example.net
+ORD009102,CUST6183,Carol Hanna,Monitor,Computing,5.0,1738.4,2024-10-07,East,PayPal,26.53,john79@example.org
+ORD009103,CUST8104,Sandra White,Hard Drive,Computing,7.0,1474.49,2024-09-28,West,Credit Card,13.64,pricejohn@example.com
+ORD009104,CUST7208,Monique Craig,Speaker,Audio,2.0,277.46,2024-09-09,Central,Cash,35.56,josejones@example.net
+ORD009105,CUST1424,Jason Estrada,Speaker,Computing,6.0,142.2,2024-10-11,South,PayPal,14.61,christiegarcia@example.org
+ORD009106,CUST5055,Jason Martinez,Smartwatch,Audio,5.0,144.22,2024-09-27,East,Bank Transfer,15.29,beckerjulia@example.org
+ORD009107,CUST2270,Jennifer Rogers,Monitor,Computing,6.0,1606.72,2024-09-05,South,Debit Card,48.74,brendan43@example.com
+ORD009108,CUST5425,Jennifer Davis,Tablet,Computing,8.0,1319.71,2024-10-14,North,Bank Transfer,9.48,claytonquinn@example.org
+ORD009109,CUST3041,Thomas Young,Charger,Electronics,3.0,,2024-09-25,Central,Bank Transfer,22.07,schwartzmichelle@example.net
+ORD009110,CUST9707,Juan Solis,Printer,Storage,8.0,1292.71,2024-10-14,Central,Debit Card,29.97,amandaadkins@example.org
+ORD009111,CUST2802,Amy Rubio,Smartwatch,Storage,9.0,510.53,2024-09-10,West,Debit Card,9.85,greenlance@example.com
+ORD009112,CUST9984,Amber Ross,Mouse,Computing,5.0,193.59,2024-09-08,South,PayPal,6.75,newmanluke@example.com
+ORD009113,CUST7664,Jay Sutton,Mouse,Computing,5.0,741.34,2024-09-17,South,Credit Card,29.41,jasondavis@example.com
+ORD009114,CUST2080,Karen Salinas,Keyboard,Audio,7.0,412.19,2024-09-18,East,Credit Card,10.16,destiny43@example.org
+ORD009115,CUST6396,Chelsea Graham,Printer,Storage,4.0,1262.73,2024-09-04,North,Bank Transfer,16.3,kelly39@example.org
+ORD009116,CUST2457,Robert Quinn,Monitor,Electronics,3.0,206.38,2024-10-10,North,Debit Card,27.38,brianowens@example.net
+ORD009117,CUST6944,Kimberly Stark,Keyboard,Storage,3.0,1548.65,2024-09-08,South,Bank Transfer,20.64,montoyamark@example.org
+ORD009118,CUST6464,Jessica Sanchez,Monitor,Accessories,9.0,1397.95,2024-09-19,East,Credit Card,36.98,jessica08@example.net
+ORD009119,CUST5476,Stephanie Snyder,USB Cable,Storage,,1476.92,2024-09-20,Central,Credit Card,48.31,sullivanyvonne@example.org
+ORD009120,CUST3397,Travis Sanchez,Camera,Electronics,9.0,1931.5,2024-10-09,west,Cash,38.89,sarahwerner@example.com
+ORD009121,CUST4698,Tiffany Smith,Speaker,Storage,8.0,1306.7,2024-10-06,Central,Credit Card,50.0,nathanrojas@example.org
+ORD009122,CUST5483,Molly Porter,Router,Electronics,1.0,1580.48,2024-09-29,North,Cash,22.5,xrobinson@example.org
+ORD009123,CUST1161,Caroline Liu,Hard Drive,Audio,8.0,185.23,2024-09-04,North,Bank Transfer,18.74,lisa34@example.net
+ORD009124,CUST2604,Rita Gonzalez,USB Cable,Computing,4.0,1887.08,2024-09-24,South,PayPal,14.57,michaelwoods@example.net
+ORD009125,CUST7179,Matthew Austin,Hard Drive,Audio,6.0,449.64,2024-10-02,North,Credit Card,44.82,charles40@example.net
+ORD009126,CUST4640,Gary Barnes,USB Cable,Computing,8.0,994.2,2024-09-27,East,Cash,22.55,robert74@example.com
+ORD009127,CUST7203,Derrick Olson,Camera,Audio,1.0,1914.87,2024-09-09,Central,PayPal,36.99,robert78@example.org
+ORD009128,CUST2720,Curtis Ruiz,Smartphone,Audio,4.0,371.85,2024-10-11,South,PayPal,35.36,meyertara@example.net
+ORD009129,CUST3023,Alicia Clark,Laptop,Computing,2.0,86.44,2024-09-22,East,Bank Transfer,7.57,christopher00@example.com
+ORD009130,CUST3879,Sherri Washington,Laptop,Electronics,1.0,605.37,2024-09-08,East,Debit Card,44.58,kennethvargas@example.org
+ORD009131,CUST9625,Cody Williams,Router,Accessories,4.0,326.24,2024-09-30,West,PayPal,26.89,natashafrost@example.net
+ORD009132,CUST6022,Teresa Everett,Speaker,Computing,3.0,1341.36,2024-09-23,North,Bank Transfer,15.06,nicholashernandez@example.org
+ORD009133,CUST9021,Matthew Rodriguez,Monitor,Electronics,9.0,568.29,2024-10-12,North,Debit Card,49.06,xrodriguez@example.org
+ORD009134,CUST2565,Terri Riley,Laptop,Electronics,1.0,140.66,2024-09-09,East,PayPal,38.89,scott77@example.com
+ORD009135,CUST9666,Amy Nguyen,Router,Electronics,6.0,1787.75,2024-09-06,South,Bank Transfer,32.75,sara37@example.net
+ORD009136,CUST6716,Larry Baker,Laptop,Storage,4.0,114.15,2024-09-12,East,Bank Transfer,49.48,benjamin90@example.net
+ORD009137,CUST5620,Henry Beck,USB Cable,Computing,4.0,554.19,2024-09-22,east,Cash,39.05,steven52@example.org
+ORD009138,CUST5440,Christina Gonzalez,Speaker,Computing,3.0,492.73,2024-09-30,North,Bank Transfer,10.45,normanmary@example.net
+ORD009139,CUST2623,Melissa Clark,Printer,Audio,2.0,62.63,2024-10-04,Central,PayPal,49.6,crystal01@example.org
+ORD009140,CUST1785,Angela Thompson,Hard Drive,Computing,4.0,343.81,2024-09-02,North,PayPal,31.89,garysmith@example.org
+ORD009141,CUST3797,Robert Thomas,Router,Electronics,7.0,1632.65,2024-09-28,West,Credit Card,18.47,molinajanet@example.com
+ORD009142,CUST6210,Makayla Harris,Smartwatch,Accessories,7.0,90.45,2024-09-20,West,PayPal,41.79,joshuasoto@example.com
+ORD009143,CUST7382,Claudia Fuller,Hard Drive,Accessories,1.0,62.07,2024-09-21,South,Debit Card,7.16,donglenn@example.org
+ORD009144,CUST3960,Charles Henry,Keyboard,Audio,3.0,1273.89,2024-09-01,central,Credit Card,34.45,charles08@example.net
+ORD009145,CUST6655,Kevin Macdonald,Keyboard,Computing,,192.41,2024-09-09,East,Bank Transfer,12.17,haynesamy@example.com
+ORD009146,CUST9711,Megan Webb,Charger,Accessories,3.0,753.2,2024-09-07,Central,Credit Card,8.94,hugheslaurie@example.net
+ORD009147,CUST7597,Elizabeth Mccullough,Speaker,Computing,6.0,20.24,2024-09-29,North,Debit Card,20.93,matthewwall@example.net
+ORD009148,CUST8812,Alexandra Chen,Router,Audio,7.0,734.95,2024-09-20,North,Credit Card,21.04,michelle08@example.net
+ORD009149,CUST3090,Barbara Johnson,Speaker,Computing,4.0,646.98,2024-09-12,East,Debit Card,32.02,turnermichael@example.net
+ORD009150,CUST5244,Susan Griffith,Smartphone,Audio,7.0,1231.59,2024-09-04,East,Bank Transfer,30.44,ismith@example.net
+ORD009151,CUST1155,Nicholas Hansen,Smartphone,Storage,6.0,1006.2,2024-09-20,West,Credit Card,35.96,lindsaywebb@example.com
+ORD009152,CUST9414,James Rose,Hard Drive,Accessories,1.0,1362.18,2024-09-18,North,PayPal,12.83,travis07@example.com
+ORD009153,CUST3547,William Gonzalez,Mouse,Audio,1.0,1872.73,2024-10-12,North,PayPal,44.19,gilbert49@example.net
+ORD009154,CUST3070,Cheryl Sanchez,Printer,Audio,4.0,1593.61,2024-09-03,West,Debit Card,43.64,donna89@example.com
+ORD009155,CUST3337,Julia Phillips,Laptop,Audio,7.0,,2024-09-06,South,Debit Card,14.73,kzamora@example.org
+ORD009156,CUST7206,Richard Shelton,USB Cable,Audio,4.0,123.57,2024-10-05,South,Debit Card,26.31,cjohnson@example.com
+ORD009157,CUST5380,Tiffany Williams,Speaker,Audio,7.0,1980.82,2024-09-09,West,Bank Transfer,26.96,christopher65@example.net
+ORD009158,CUST1866,William Dillon,Smartwatch,Audio,6.0,654.96,2024-09-14,North,Debit Card,46.46,ejohnson@example.com
+ORD009159,CUST7064,Daniel Thornton,Laptop,Computing,4.0,565.0,2024-10-11,North,PayPal,45.75,sarabailey@example.com
+ORD009160,CUST5081,Javier Edwards,Speaker,Electronics,,816.58,2024-09-03,South,PayPal,8.04,katherinerogers@example.org
+ORD009161,CUST7852,Tyler Noble,Speaker,Audio,,1570.06,2024-09-15,East,Debit Card,48.11,owallace@example.com
+ORD009162,CUST8500,Tom Hogan,Mouse,Electronics,7.0,1909.29,2024-10-03,East,Cash,8.09,anthonytorres@example.com
+ORD009163,CUST3999,Robert Acosta,Tablet,Storage,,1115.59,2024-09-01,West,Debit Card,29.73,wstrickland@example.net
+ORD009164,CUST8191,Kristie Villanueva,Tablet,Storage,,322.29,2024-10-07,East,Cash,19.02,peterscourtney@example.com
+ORD009165,CUST6799,Sean Becker,Headphones,Accessories,7.0,440.67,2024-10-03,south,Credit Card,22.57,maureenbowman@example.net
+ORD009166,CUST8678,Troy Gutierrez,Speaker,Audio,6.0,820.25,2024-09-11,central,Credit Card,33.2,tinaflores@example.net
+ORD009167,CUST9228,Heather Richard,Hard Drive,Accessories,4.0,,2024-09-16,West,PayPal,31.27,christopher12@example.com
+ORD009168,CUST5699,Derek Santos,Speaker,Accessories,8.0,488.72,2024-10-14,North,Credit Card,12.54,rebecca16@example.org
+ORD009169,CUST5519,Rachel Smith,Printer,Accessories,8.0,1702.84,2024-09-05,Central,Credit Card,48.64,nmcgee@example.net
+ORD009170,CUST8008,David Middleton,Hard Drive,Accessories,2.0,571.73,2024-10-14,South,Credit Card,6.29,glenn05@example.com
+ORD009171,CUST9529,Luis Anderson,Hard Drive,Computing,1.0,1192.01,2024-09-24,North,Bank Transfer,20.45,ssmith@example.net
+ORD009172,CUST4748,Brandy Holmes,Monitor,Audio,8.0,966.93,2024-09-21,East,Bank Transfer,41.06,dustinduarte@example.org
+ORD009173,CUST6000,Cody Turner,Hard Drive,Computing,7.0,1848.14,2024-09-01,West,Debit Card,43.29,zsaunders@example.com
+ORD009174,CUST2424,Kevin Burns,Keyboard,Accessories,2.0,1263.77,2024-10-03,East,Cash,40.88,oclark@example.net
+ORD009175,CUST6007,Steven Smith,Smartwatch,Audio,5.0,674.86,2024-10-03,West,PayPal,21.76,nathangeorge@example.org
+ORD009176,CUST7660,David Mccoy,Charger,Storage,5.0,1283.15,2024-09-30,South,Bank Transfer,35.3,flittle@example.net
+ORD009177,CUST6123,Victoria Andrews,Charger,Computing,7.0,648.7,2024-09-24,South,Bank Transfer,39.39,airwin@example.net
+ORD009178,CUST2476,Jennifer Butler,Mouse,Storage,2.0,196.28,2024-09-06,North,PayPal,31.01,walkeranne@example.org
+ORD009179,CUST2302,Kristin Ellison,Printer,Audio,9.0,978.64,2024-09-10,West,Bank Transfer,35.56,andersonbenjamin@example.com
+ORD009180,CUST2256,Denise Yang,Monitor,Accessories,9.0,1722.62,2024-09-25,Central,PayPal,29.91,antonio89@example.net
+ORD009181,CUST4932,Megan Warren,Laptop,Audio,5.0,1819.81,2024-09-24,East,Debit Card,7.47,marycook@example.net
+ORD009182,CUST2534,Ronald Brown,Charger,Accessories,2.0,1094.77,2024-09-24,West,Debit Card,17.3,williamselizabeth@example.org
+ORD009183,CUST3705,Amanda Martin,Printer,Storage,7.0,1403.85,2024-10-11,Central,Credit Card,36.62,bishopamanda@example.com
+ORD009184,CUST1940,Rachel Carter,Smartphone,Audio,4.0,1227.6,2024-10-01,East,PayPal,15.87,logannelson@example.org
+ORD009185,CUST2385,Christopher Lewis,Monitor,Audio,3.0,1624.67,2024-09-11,South,PayPal,25.5,andrewlivingston@example.com
+ORD009186,CUST5683,Damon Anderson,Monitor,Audio,7.0,220.79,2024-09-26,South,Debit Card,29.06,david07@example.com
+ORD009187,CUST9074,Sherry Hall,Keyboard,Computing,7.0,812.31,2024-09-19,North,Bank Transfer,35.19,mary60@example.org
+ORD009188,CUST1175,Antonio Williams,Router,Electronics,1.0,518.1,2024-09-15,South,PayPal,16.66,karen37@example.net
+ORD009189,CUST7946,Carol Rivera,Speaker,Computing,7.0,29.04,2024-09-02,South,PayPal,31.78,davishannah@example.net
+ORD009190,CUST9334,Allen Anderson,Monitor,Storage,5.0,1662.55,2024-09-13,South,Bank Transfer,31.84,dosborn@example.net
+ORD009191,CUST3235,Aaron Morgan,Smartphone,Accessories,7.0,282.21,2024-09-23,West,Debit Card,43.03,chernandez@example.org
+ORD009192,CUST8858,Maria Johnson,Monitor,Storage,8.0,657.57,2024-10-10,North,PayPal,29.84,dianawood@example.com
+ORD009193,CUST9156,Jesse Hernandez,Charger,Audio,7.0,1735.87,2024-09-02,West,PayPal,18.28,elawrence@example.com
+ORD009194,CUST9437,Michael Nguyen,Charger,Electronics,2.0,1447.08,2024-09-14,Central,Bank Transfer,28.52,julie08@example.com
+ORD009195,CUST9722,Daniel Dixon,Router,Audio,4.0,1142.33,2024-10-11,South,Credit Card,9.83,karenwhite@example.com
+ORD009196,CUST3042,Jeffrey Martin,Tablet,Computing,6.0,631.56,2024-09-08,Central,Bank Transfer,32.35,wallerallison@example.com
+ORD009197,CUST7643,Rachel Baker,Mouse,Accessories,9.0,1038.39,2024-09-03,central,Bank Transfer,46.23,rickycarey@example.org
+ORD009198,CUST1227,Diane Hall,Headphones,Storage,5.0,,2024-10-03,West,Credit Card,28.84,bmorgan@example.net
+ORD009199,CUST4115,Adriana Perez,Router,Computing,,1458.95,2024-09-27,South,PayPal,18.15,katrinamontgomery@example.net
+ORD009200,CUST1119,Jason Acevedo,Speaker,Electronics,4.0,486.82,2024-10-12,West,Credit Card,23.25,hruiz@example.org
+ORD009201,CUST7962,Adrian Fitzgerald,Speaker,Computing,8.0,966.72,2024-09-21,East,Cash,45.58,dan97@example.net
+ORD009202,CUST9754,Katherine Duran DVM,Camera,Computing,4.0,203.42,2024-10-09,East,Credit Card,41.59,chunter@example.com
+ORD009203,CUST6653,Erika Ellis,Laptop,Electronics,8.0,1426.19,2024-09-20,South,Debit Card,41.14,alisonburns@example.net
+ORD009204,CUST5001,Jeremiah Cruz,Keyboard,Storage,4.0,1793.32,2024-10-06,Central,PayPal,30.38,markhudson@example.com
+ORD009205,CUST9652,Deanna Kelley,Tablet,Accessories,8.0,920.57,2024-09-15,West,Cash,22.84,svazquez@example.com
+ORD009206,CUST1693,Kenneth Hill,Mouse,Computing,3.0,181.11,2024-09-24,Central,Cash,10.96,valenzuelamichael@example.org
+ORD009207,CUST8350,Crystal Porter,Charger,Audio,4.0,1891.02,2024-10-07,East,Credit Card,48.9,thomas76@example.org
+ORD009208,CUST3761,Lisa Collins,Headphones,Storage,9.0,902.94,2024-09-26,West,Cash,13.06,dhudson@example.org
+ORD009209,CUST9577,Danielle Huff,Charger,Storage,5.0,175.38,2024-09-21,West,PayPal,16.35,michaelpatterson@example.com
+ORD009210,CUST4687,David Rice,Smartphone,Electronics,3.0,389.83,2024-09-10,West,PayPal,39.39,melissa14@example.com
+ORD009211,CUST3864,Justin Martin,Smartwatch,Storage,3.0,253.76,2024-09-18,south,Bank Transfer,20.78,catherine83@example.org
+ORD009212,CUST2230,Daisy Norman,USB Cable,Audio,4.0,407.88,2024-10-04,South,Bank Transfer,31.27,james09@example.net
+ORD009213,CUST7013,Julia Robertson,Camera,Storage,2.0,,2024-09-29,South,Debit Card,39.27,jeremy18@example.net
+ORD009214,CUST3184,Stacy Mullins,Printer,Accessories,7.0,1846.98,2024-10-04,West,Credit Card,30.03,daniellucas@example.com
+ORD009215,CUST9416,Diane Conner,Camera,Electronics,,430.79,2024-09-14,Central,Cash,27.08,brandonortega@example.net
+ORD009216,CUST6788,Kim Frank,USB Cable,Audio,9.0,892.85,2024-09-13,North,Bank Transfer,7.28,xmiranda@example.com
+ORD009217,CUST1834,Holly Nunez,Printer,Accessories,8.0,1464.07,2024-09-01,Central,PayPal,26.94,lisabarnett@example.net
+ORD009218,CUST7925,Catherine Gardner,USB Cable,Electronics,3.0,1359.1,2024-10-05,East,Cash,25.48,colemandaniel@example.org
+ORD009219,CUST9118,Benjamin Malone,USB Cable,Electronics,5.0,1913.62,2024-10-04,east,Credit Card,44.62,xmitchell@example.org
+ORD009220,CUST7211,Dustin Davis,USB Cable,Accessories,8.0,1932.59,2024-09-04,South,Cash,25.13,vhanson@example.com
+ORD009221,CUST3793,Julian Allison,Laptop,Storage,8.0,1148.25,2024-10-09,North,Cash,33.35,egray@example.org
+ORD009222,CUST7115,Brandon Strong,USB Cable,Audio,2.0,1508.56,2024-09-08,South,Debit Card,39.82,urios@example.org
+ORD009223,CUST2855,Scott Green,USB Cable,Audio,1.0,781.9,2024-09-07,Central,Credit Card,26.05,melissa09@example.com
+ORD009224,CUST6537,Samantha Lopez,Headphones,Computing,5.0,867.62,2024-09-19,South,Cash,16.74,zachary13@example.net
+ORD009225,CUST5092,Tara Holmes,Mouse,Computing,,223.06,2024-09-30,east,PayPal,45.23,joshuaruiz@example.net
+ORD009226,CUST9832,Louis Luna,Headphones,Electronics,7.0,1352.05,2024-09-15,East,PayPal,45.3,lori00@example.com
+ORD009227,CUST2931,Kimberly Dillon,Tablet,Computing,8.0,552.88,2024-09-06,South,Debit Card,45.49,michelle85@example.net
+ORD009228,CUST5752,Diana Clarke,Speaker,Audio,6.0,174.43,2024-09-16,Central,Bank Transfer,17.27,smithkatherine@example.org
+ORD009229,CUST5901,Heidi Baker,Headphones,Audio,3.0,,2024-09-12,West,Credit Card,19.2,alanjimenez@example.net
+ORD009230,CUST8915,Robert Jenkins,Speaker,Computing,1.0,1449.19,2024-10-02,Central,Cash,46.35,john63@example.com
+ORD009231,CUST5809,Amber Coleman,Tablet,Computing,2.0,470.18,2024-09-16,South,Debit Card,10.66,umiller@example.com
+ORD009232,CUST5337,Grant Price,Hard Drive,Electronics,2.0,1543.64,2024-09-13,Central,PayPal,34.51,amy79@example.org
+ORD009233,CUST4490,Tricia Valencia,Headphones,Audio,,1813.34,2024-10-10,East,Cash,18.15,lorraine48@example.com
+ORD009234,CUST1036,Michael Reynolds,Tablet,Storage,5.0,692.23,2024-09-10,North,PayPal,37.46,amybaker@example.org
+ORD009235,CUST7449,Jeffrey Cox,Headphones,Audio,2.0,1591.04,2024-09-06,East,Cash,42.51,hsmith@example.com
+ORD009236,CUST4562,Max Douglas,Charger,Electronics,9.0,866.63,2024-09-25,East,Credit Card,23.37,perezdonna@example.org
+ORD009237,CUST5994,Robert Perez,Router,Accessories,6.0,1548.07,2024-09-23,West,PayPal,11.8,ramirezdaniel@example.org
+ORD009238,CUST9446,Sarah Daugherty,Mouse,Computing,7.0,624.53,2024-10-10,South,Debit Card,37.95,bwelch@example.net
+ORD009239,CUST1580,Douglas Barker,Headphones,Accessories,3.0,1864.06,2024-09-01,West,Debit Card,7.51,stricklandalison@example.net
+ORD009240,CUST8586,Timothy Fleming,Router,Computing,7.0,1974.61,2024-10-02,West,Debit Card,5.67,wellsscott@example.com
+ORD009241,CUST8999,Stephen Riley,USB Cable,Computing,4.0,782.12,2024-10-02,South,Debit Card,44.47,mary67@example.org
+ORD009242,CUST1942,Shawn Ramirez,Headphones,Storage,8.0,410.66,2024-09-17,Central,Bank Transfer,41.76,natalie42@example.org
+ORD009243,CUST6828,Danny Perez,Tablet,Storage,9.0,1375.69,2024-10-07,North,Cash,31.19,antonio08@example.org
+ORD009244,CUST1096,Michael Mitchell,Printer,Computing,5.0,1173.84,2024-09-02,West,Cash,34.94,kruegerbryan@example.net
+ORD009245,CUST8542,Nicholas Smith,Camera,Audio,3.0,1983.06,2024-10-01,West,Cash,47.87,robertsmith@example.com
+ORD009246,CUST6382,Katherine Smith,Charger,Electronics,6.0,1626.19,2024-09-27,Central,Bank Transfer,7.82,bryanwilson@example.net
+ORD009247,CUST5888,Melinda Cruz,Router,Electronics,3.0,1672.84,2024-10-10,South,Debit Card,14.75,moodymarissa@example.net
+ORD009248,CUST6798,Jordan Rangel,Smartwatch,Computing,6.0,1457.33,2024-09-08,East,Credit Card,37.81,vandrade@example.net
+ORD009249,CUST2755,Nicholas Gaines,Camera,Electronics,7.0,711.96,2024-10-14,Central,Debit Card,16.88,aguilarlaura@example.org
+ORD009250,CUST1084,Ashley Patterson,Router,Electronics,6.0,1872.7,2024-09-08,East,Bank Transfer,14.33,edwardortiz@example.net
+ORD009251,CUST6729,Anthony Gallagher,Speaker,Audio,4.0,939.88,2024-09-04,North,Credit Card,24.9,rwalker@example.com
+ORD009252,CUST4050,Brianna Kelly,Headphones,Audio,7.0,808.49,2024-10-07,West,Bank Transfer,37.57,cparker@example.net
+ORD009253,CUST7587,Jennifer Howell,USB Cable,Computing,2.0,401.35,2024-09-20,north,PayPal,14.47,kim79@example.net
+ORD009254,CUST6808,Katrina Smith,Printer,Electronics,5.0,619.04,2024-10-12,East,Cash,24.33,linda59@example.org
+ORD009255,CUST1145,Kimberly Anthony,Keyboard,Computing,6.0,20.46,2024-09-07,east,Cash,28.35,alexisbrown@example.org
+ORD009256,CUST2660,Joseph Weaver,Laptop,Audio,6.0,1325.24,2024-10-06,East,Bank Transfer,12.75,krista07@example.com
+ORD009257,CUST8058,Jasmine Mcmillan,Router,Electronics,5.0,1217.24,2024-09-19,West,Credit Card,26.46,stephanie35@example.net
+ORD009258,CUST9061,Benjamin Jones,Monitor,Audio,,815.61,2024-10-01,south,PayPal,43.96,edwinfisher@example.org
+ORD009259,CUST4236,Mitchell Maynard,Hard Drive,Accessories,8.0,1934.73,2024-10-13,South,PayPal,38.57,haleyharrison@example.org
+ORD009260,CUST2388,Wendy Brown,Smartphone,Electronics,,1391.11,2024-09-11,West,Debit Card,27.66,shawn74@example.com
+ORD009261,CUST9668,Angela Buchanan,Tablet,Accessories,6.0,497.54,2024-09-09,South,Debit Card,10.64,fowlerrobyn@example.com
+ORD009262,CUST9426,Nicholas Wells,Smartphone,Accessories,1.0,767.33,2024-10-12,South,Credit Card,6.05,davegraves@example.net
+ORD009263,CUST3518,Raymond Edwards,Mouse,Audio,1.0,1039.34,2024-09-09,West,Debit Card,8.03,erin84@example.com
+ORD009264,CUST7729,Billy Jenkins,Camera,Audio,1.0,1097.97,2024-09-14,South,Cash,38.76,simmonskaren@example.net
+ORD009265,CUST3029,Samuel Lewis,Smartwatch,Storage,4.0,562.85,2024-09-01,South,Bank Transfer,36.7,robertchandler@example.com
+ORD009266,CUST8985,Lauren Webb,Hard Drive,Electronics,3.0,510.88,2024-10-05,Central,Cash,38.57,nicholas26@example.net
+ORD009267,CUST1113,Jesse Erickson,Speaker,Storage,5.0,610.05,2024-10-08,North,PayPal,18.82,kochjonathan@example.org
+ORD009268,CUST3549,Melinda Hawkins,Keyboard,Computing,7.0,1927.28,2024-10-14,North,PayPal,9.05,mark01@example.net
+ORD009269,CUST5098,Justin Colon,Speaker,Computing,,729.29,2024-10-10,North,Bank Transfer,37.14,matthew70@example.org
+ORD009270,CUST4704,Hannah Lawrence,Printer,Audio,3.0,758.29,2024-10-13,Central,Credit Card,46.51,emily17@example.org
+ORD009271,CUST8711,Brian Olsen,Keyboard,Computing,2.0,1444.95,2024-09-26,North,PayPal,25.35,stephenwillis@example.org
+ORD009272,CUST7477,Joseph Bullock,Hard Drive,Accessories,2.0,338.9,2024-10-11,East,Credit Card,39.39,walshalison@example.com
+ORD009273,CUST7132,Diane Stone,Smartwatch,Computing,3.0,1292.03,2024-09-15,North,Cash,37.76,perezkathleen@example.net
+ORD009274,CUST5903,Nicholas Smith,Charger,Storage,3.0,1337.59,2024-10-01,West,Debit Card,43.42,cherylmurphy@example.org
+ORD009275,CUST6971,Daniel Soto,USB Cable,Electronics,3.0,,2024-09-01,north,Bank Transfer,6.28,fishercolton@example.org
+ORD009276,CUST8017,Deborah Wallace,Tablet,Audio,8.0,392.84,2024-10-14,East,Debit Card,47.99,lynn42@example.com
+ORD009277,CUST3984,Patricia Ramos,Tablet,Electronics,3.0,941.51,2024-10-02,North,Credit Card,43.94,marktaylor@example.com
+ORD009278,CUST9788,Ruben Francis,Headphones,Audio,6.0,1673.46,2024-09-25,South,Credit Card,44.44,shannonaustin@example.org
+ORD009279,CUST5415,Jason Rogers,Router,Computing,9.0,1468.96,2024-09-15,East,Cash,49.84,collierpaul@example.net
+ORD009280,CUST2780,Lisa Ross,Smartphone,Computing,8.0,1748.92,2024-09-28,West,Cash,33.78,denise44@example.org
+ORD009281,CUST8185,Michael Anderson,Tablet,Audio,6.0,1704.39,2024-09-10,South,Credit Card,8.68,simonbrandi@example.net
+ORD009282,CUST8198,Lorraine Thompson,Printer,Electronics,5.0,1030.81,2024-09-26,South,Cash,42.03,diamondstone@example.org
+ORD009283,CUST3651,Brittney Wilcox,Keyboard,Accessories,5.0,1250.6,2024-09-12,Central,Bank Transfer,11.07,laura96@example.org
+ORD009284,CUST3291,Eric Cooley,Keyboard,Audio,8.0,1842.86,2024-09-13,South,PayPal,38.21,wagnercharlene@example.net
+ORD009285,CUST6795,Erica Williamson MD,Router,Accessories,7.0,1486.28,2024-10-14,North,Bank Transfer,24.08,imurillo@example.net
+ORD009286,CUST8110,Ann Sanchez,Monitor,Storage,5.0,726.02,2024-09-04,South,Credit Card,5.3,daniel88@example.org
+ORD009287,CUST1095,Diana Greene,Smartphone,Audio,6.0,711.11,2024-09-20,South,PayPal,24.61,annchen@example.com
+ORD009288,CUST6885,Molly Allen,Hard Drive,Audio,5.0,743.37,2024-09-07,Central,Credit Card,40.85,kevinwillis@example.org
+ORD009289,CUST4251,Donna Vega,Router,Accessories,9.0,998.47,2024-10-13,North,Bank Transfer,8.93,whitepaul@example.net
+ORD009290,CUST2813,Brad Bell,Keyboard,Accessories,6.0,735.17,2024-09-12,North,Credit Card,5.1,oroberts@example.com
+ORD009291,CUST4105,Samuel Scott,Smartwatch,Computing,3.0,388.01,2024-10-12,South,Cash,25.37,jonathan97@example.org
+ORD009292,CUST5667,Nancy Jennings,Monitor,Electronics,3.0,1196.31,2024-10-07,West,Credit Card,5.07,umorgan@example.com
+ORD009293,CUST1659,Daniel Robinson,Camera,Computing,4.0,1740.5,2024-09-08,West,Bank Transfer,47.06,james82@example.org
+ORD009294,CUST3190,Haley Brown,Smartphone,Computing,5.0,993.21,2024-09-16,north,Cash,42.12,deborahnelson@example.net
+ORD009295,CUST7464,Janet Chambers,Laptop,Accessories,9.0,450.78,2024-10-02,West,PayPal,33.36,griffinkim@example.net
+ORD009296,CUST7898,Leah Levine,Headphones,Audio,2.0,1629.08,2024-10-07,North,Bank Transfer,5.78,rebecca74@example.org
+ORD009297,CUST6426,Anthony King,Headphones,Audio,2.0,1515.39,2024-09-07,North,Debit Card,30.64,ronnierice@example.net
+ORD009298,CUST1517,Heather Turner,Speaker,Accessories,1.0,1405.22,2024-09-25,East,Debit Card,35.2,scottcarpenter@example.net
+ORD009299,CUST3626,Dr. Mary Taylor DVM,Smartphone,Audio,8.0,1354.64,2024-09-25,North,Bank Transfer,31.44,cbennett@example.com
+ORD009300,CUST4260,Kevin Hernandez,Headphones,Electronics,,1568.02,2024-09-14,East,Bank Transfer,47.61,williamsmichael@example.net
+ORD009301,CUST8852,Ronald Compton,Mouse,Storage,6.0,1663.23,2024-09-15,South,Debit Card,42.41,danielkim@example.org
+ORD009302,CUST5354,Jessica Barnes,Charger,Audio,2.0,1798.02,2024-10-14,central,Debit Card,21.43,jamessims@example.com
+ORD009303,CUST2946,Matthew Banks,Printer,Audio,9.0,1226.09,2024-09-02,North,Debit Card,36.27,josephgordon@example.org
+ORD009304,CUST7899,Ronnie Foster,Laptop,Computing,4.0,796.88,2024-09-07,south,Bank Transfer,25.75,patrickwright@example.com
+ORD009305,CUST9012,James Austin,Speaker,Accessories,5.0,194.34,2024-09-28,North,Cash,46.78,aliciacurry@example.net
+ORD009306,CUST9119,Russell Williams DDS,Printer,Audio,2.0,1449.26,2024-09-06,North,Credit Card,32.82,patricia98@example.org
+ORD009307,CUST3087,Christopher Perez,Tablet,Accessories,,296.15,2024-09-10,Central,Credit Card,31.19,hooverjonathan@example.com
+ORD009308,CUST6322,Joe Valdez,Router,Computing,7.0,1739.13,2024-09-11,east,Cash,27.53,uward@example.com
+ORD009309,CUST7551,Michelle Townsend,Monitor,Electronics,5.0,821.25,2024-09-07,North,Credit Card,22.0,paulahenson@example.net
+ORD009310,CUST9222,Nicole Mullen,Hard Drive,Storage,1.0,1754.24,2024-09-08,North,Cash,11.66,richardsonheather@example.com
+ORD009311,CUST7370,Anthony Diaz,Router,Electronics,9.0,1044.64,2024-09-24,East,Cash,17.33,cole52@example.com
+ORD009312,CUST3153,Scott Long,Laptop,Storage,2.0,915.7,2024-09-21,West,Credit Card,19.96,hcabrera@example.net
+ORD009313,CUST2797,Anna Mullins,Router,Electronics,4.0,737.31,2024-10-12,Central,Credit Card,11.93,zadkins@example.org
+ORD009314,CUST2767,Karen Pittman,Laptop,Storage,6.0,137.7,2024-09-01,Central,Credit Card,41.57,johnsonjames@example.org
+ORD009315,CUST1346,Kimberly Meadows,Hard Drive,Electronics,1.0,38.86,2024-10-12,North,PayPal,5.1,matthewanderson@example.net
+ORD009316,CUST3066,Reginald Day,USB Cable,Accessories,9.0,1025.23,2024-09-11,Central,Credit Card,46.21,gnguyen@example.com
+ORD009317,CUST3548,Christina Davis,Hard Drive,Storage,9.0,1803.79,2024-09-29,West,Bank Transfer,10.77,alyssawalker@example.com
+ORD009318,CUST6638,Brandon Leon,Hard Drive,Accessories,8.0,1178.83,2024-09-09,North,Bank Transfer,7.29,lauren87@example.net
+ORD009319,CUST9192,Lisa Burns,Charger,Computing,9.0,1726.95,2024-10-09,East,PayPal,49.78,rogertodd@example.org
+ORD009320,CUST1223,Joseph Butler,Keyboard,Audio,4.0,1999.5,2024-09-06,east,Bank Transfer,49.99,kempcathy@example.com
+ORD009321,CUST4874,Steven Stanton,Smartwatch,Computing,9.0,370.37,2024-09-28,North,Credit Card,13.63,deanna82@example.net
+ORD009322,CUST1852,Ann Russell,Printer,Computing,4.0,1324.59,2024-09-06,East,PayPal,11.02,phillipsrichard@example.org
+ORD009323,CUST6605,Joshua Ross,Headphones,Storage,,843.14,2024-09-20,East,Debit Card,13.9,vsawyer@example.org
+ORD009324,CUST8039,Janice Beck DDS,Headphones,Storage,6.0,430.26,2024-10-09,North,Debit Card,28.01,jjohnson@example.net
+ORD009325,CUST1131,Fred Andrews,Monitor,Computing,7.0,493.94,2024-09-16,South,Cash,19.45,clarkangela@example.org
+ORD009326,CUST8116,Paul Arias,Keyboard,Electronics,-3.0,501.38,2024-09-25,Central,Credit Card,20.14,washingtondavid@example.net
+ORD009327,CUST8867,Gregory Hughes,Charger,Audio,2.0,1463.62,2024-10-07,Central,Cash,41.43,richardhamilton@example.com
+ORD009328,CUST5742,Lynn Bowen,USB Cable,Accessories,5.0,720.31,2024-09-02,South,Debit Card,45.06,gallison@example.com
+ORD009329,CUST5623,Lisa Hansen,Speaker,Accessories,3.0,523.37,2024-09-19,East,Bank Transfer,48.64,amy94@example.net
+ORD009330,CUST8961,Kelsey Benjamin,Charger,Electronics,3.0,1773.74,2024-09-13,Central,PayPal,28.16,christopherlee@example.org
+ORD009331,CUST2353,Billy Hubbard,Monitor,Audio,7.0,84.13,2024-09-11,West,Debit Card,16.08,anthonyjefferson@example.com
+ORD009332,CUST8027,Christina Zimmerman,Smartphone,Electronics,6.0,1475.46,2024-10-14,South,Cash,29.97,fordethan@example.com
+ORD009333,CUST5059,Randy Lee,Charger,Accessories,3.0,1921.73,2024-10-01,East,Bank Transfer,44.2,jay85@example.com
+ORD009334,CUST3498,David Wilson,Charger,Electronics,7.0,1257.27,2024-09-25,West,PayPal,6.39,melissadeleon@example.net
+ORD009335,CUST9376,Melissa Burns,Mouse,Storage,6.0,1103.55,2024-09-19,south,Bank Transfer,46.01,qpaul@example.net
+ORD009336,CUST4061,Nathan Mitchell,Speaker,Accessories,1.0,137.9,2024-10-09,East,Debit Card,15.19,patriciamiranda@example.org
+ORD009337,CUST5087,Stephen Rice,Headphones,Storage,5.0,1013.86,2024-09-17,North,Bank Transfer,18.97,sanfordmark@example.org
+ORD009338,CUST5606,Stephanie Duncan,Monitor,Audio,4.0,733.02,2024-10-06,East,Bank Transfer,21.38,brian90@example.com
+ORD009339,CUST2884,Sara Ramirez,Mouse,Storage,3.0,1559.74,2024-09-04,West,Cash,46.12,hansenjason@example.net
+ORD009340,CUST5317,Lisa Davis,Monitor,Electronics,3.0,1626.55,2024-09-07,Central,Bank Transfer,12.92,michael37@example.org
+ORD009341,CUST5052,Nicholas Perez,Mouse,Audio,8.0,348.51,2024-09-30,South,PayPal,15.04,alexander26@example.net
+ORD009342,CUST8031,Lee Sullivan,Smartphone,Computing,3.0,1052.12,2024-09-29,north,Debit Card,37.9,matthewsexton@example.net
+ORD009343,CUST4250,Frances Smith,Keyboard,Audio,2.0,1722.11,2024-09-25,South,Credit Card,47.06,ronaldruiz@example.org
+ORD009344,CUST8764,Jennifer Williams,Camera,Computing,5.0,1255.05,2024-09-21,East,Bank Transfer,9.71,melanie18@example.net
+ORD009345,CUST2688,Douglas Smith,Printer,Computing,3.0,970.24,2024-09-20,north,Debit Card,28.5,nicolethompson@example.net
+ORD009346,CUST9230,Allen Webster,Smartwatch,Audio,3.0,1797.74,2024-10-05,Central,Bank Transfer,46.15,jjohnson@example.org
+ORD009347,CUST3968,Mr. Mike Miller,Charger,Computing,8.0,1933.5,2024-09-12,south,Bank Transfer,44.87,rubencurtis@example.org
+ORD009348,CUST4091,Janet Figueroa,USB Cable,Storage,9.0,482.77,2024-10-12,South,Cash,47.68,jaredvelazquez@example.net
+ORD009349,CUST3436,Andrew Mitchell,Keyboard,Storage,2.0,378.66,2024-09-06,West,Debit Card,45.59,rguerra@example.net
+ORD009350,CUST4758,Cindy Zhang,Tablet,Audio,1.0,1731.81,2024-09-26,East,PayPal,19.16,mark22@example.com
+ORD009351,CUST2973,Robert Gordon,Smartwatch,Computing,8.0,498.0,2024-10-04,West,Credit Card,14.36,qcurtis@example.org
+ORD009352,CUST3167,Ashley Parker,Smartwatch,Electronics,6.0,1698.1,2024-09-02,North,Bank Transfer,45.57,ahess@example.com
+ORD009353,CUST7574,Tyrone Sanchez,Monitor,Audio,9.0,613.55,2024-09-16,South,Debit Card,37.04,doughertysarah@example.com
+ORD009354,CUST1628,Tara Roberson,USB Cable,Computing,1.0,54.06,2024-09-25,North,Debit Card,22.03,keith20@example.com
+ORD009355,CUST5486,Matthew Higgins,Keyboard,Computing,5.0,853.12,2024-09-12,Central,Bank Transfer,37.08,snyderdakota@example.net
+ORD009356,CUST4148,Heather Thomas,Router,Computing,5.0,96.08,2024-10-09,Central,Credit Card,18.82,emily92@example.net
+ORD009357,CUST3395,Daniel Nichols,Charger,Electronics,3.0,428.64,2024-10-12,West,Bank Transfer,31.16,rebekahmiller@example.net
+ORD009358,CUST7984,Samuel Duran,Keyboard,Storage,2.0,967.04,2024-09-01,West,Credit Card,15.5,daryl86@example.net
+ORD009359,CUST1289,Luke Hunt Jr.,Smartwatch,Accessories,9.0,92.36,2024-09-30,West,Debit Card,30.28,reeddavid@example.org
+ORD009360,CUST4270,Christine Steele,USB Cable,Electronics,7.0,81.89,2024-09-22,South,Bank Transfer,46.54,penanicholas@example.org
+ORD009361,CUST2489,Alexandra Lewis,Smartphone,Accessories,9.0,323.8,2024-09-19,Central,Debit Card,39.71,kimberly48@example.net
+ORD009362,CUST1834,Tony Chen,Mouse,Storage,3.0,934.09,2024-09-29,Central,Bank Transfer,34.52,randall74@example.com
+ORD009363,CUST7231,Heather Murray,USB Cable,Computing,1.0,1948.44,2024-09-02,West,Bank Transfer,16.07,matthew57@example.com
+ORD009364,CUST7673,David Lambert,Camera,Accessories,2.0,201.32,2024-10-09,Central,PayPal,7.85,carrolljesse@example.org
+ORD009365,CUST9601,Katie Rodriguez,Headphones,Accessories,6.0,1249.96,2024-10-02,South,Cash,36.98,joshua25@example.net
+ORD009366,CUST6020,Linda Olson,Keyboard,Electronics,-6.0,1002.18,2024-09-15,East,Bank Transfer,30.92,pottsmichael@example.org
+ORD009367,CUST4791,Wendy Perez,Monitor,Storage,,135.34,2024-09-19,South,Bank Transfer,14.57,wardlaura@example.com
+ORD009368,CUST4633,Brian Greene,USB Cable,Audio,9.0,83.73,2024-09-10,North,Debit Card,47.06,xvazquez@example.net
+ORD009369,CUST6507,Marc Wilson,Hard Drive,Accessories,1.0,456.11,2024-10-11,North,Credit Card,29.84,parksrodney@example.com
+ORD009370,CUST7980,Kelly Taylor,Camera,Electronics,4.0,1374.54,2024-09-16,West,Debit Card,30.73,jonathanjackson@example.com
+ORD009371,CUST8851,Kristen Beard,Smartphone,Computing,4.0,1925.37,2024-09-02,North,Cash,18.44,tonyawolf@example.net
+ORD009372,CUST2005,Stephanie Rowland,Tablet,Storage,1.0,1119.25,2024-09-25,West,Bank Transfer,44.57,penajanice@example.com
+ORD009373,CUST9353,Diana Howell,Smartphone,Computing,5.0,106.8,2024-09-23,East,Debit Card,45.11,jacksontimothy@example.net
+ORD009374,CUST7997,Sara Robinson,Camera,Computing,6.0,527.81,2024-09-12,South,Credit Card,37.18,kim05@example.com
+ORD009375,CUST1846,Wesley Strong,Headphones,Audio,9.0,1885.56,2024-10-07,Central,Cash,9.47,oholt@example.net
+ORD009376,CUST5985,Lori Fisher,Laptop,Accessories,8.0,40.83,2024-09-06,North,Cash,8.8,mcaldwell@example.org
+ORD009377,CUST2803,Louis Johnson,Keyboard,Audio,4.0,1210.86,2024-09-27,East,Bank Transfer,26.12,frank18@example.net
+ORD009378,CUST5411,Kelly Moore,Camera,Electronics,6.0,370.96,2024-10-10,South,Cash,11.39,ffoster@example.org
+ORD009379,CUST6956,Brittany Boone,Smartphone,Audio,7.0,147.35,2024-09-27,East,Credit Card,19.94,cohencarol@example.com
+ORD009380,CUST5596,Michelle White,Charger,Electronics,6.0,520.79,2024-09-17,South,Debit Card,12.71,victoriamartin@example.net
+ORD009381,CUST6751,Jimmy Nguyen,Tablet,Accessories,5.0,1874.97,2024-10-14,North,Cash,18.96,ucoleman@example.net
+ORD009382,CUST7849,Chad Holt MD,Monitor,Accessories,1.0,1527.32,2024-10-01,West,PayPal,47.43,john81@example.net
+ORD009383,CUST5046,Mark Johnson,Keyboard,Audio,7.0,355.69,2024-09-12,South,Debit Card,38.9,lori79@example.org
+ORD009384,CUST6240,Joshua Sloan,Keyboard,Computing,7.0,146.34,2024-10-12,South,Credit Card,11.22,qmoore@example.net
+ORD009385,CUST1779,Jill Williams,Smartwatch,Audio,5.0,994.39,2024-09-23,East,Credit Card,35.1,khawkins@example.net
+ORD009386,CUST3977,Heather Townsend,Headphones,Storage,9.0,120.47,2024-09-23,North,Bank Transfer,6.37,angelagibbs@example.com
+ORD009387,CUST1669,Kathleen Tucker,Smartwatch,Accessories,3.0,817.64,2024-09-18,east,Cash,49.26,caldwellcristian@example.net
+ORD009388,CUST1008,Stacy Payne,Router,Storage,1.0,1603.69,2024-09-12,West,Bank Transfer,28.93,patriciapowell@example.com
+ORD009389,CUST1854,Kaitlyn Lopez,Laptop,Storage,5.0,1009.31,2024-09-11,Central,Cash,27.74,brandonli@example.org
+ORD009390,CUST6269,Mark Montoya,Tablet,Storage,4.0,1795.32,2024-09-18,East,Debit Card,15.82,amy08@example.org
+ORD009391,CUST4473,Lindsey Anderson,Printer,Computing,6.0,1585.84,2024-09-29,Central,Bank Transfer,25.6,jessicawise@example.org
+ORD009392,CUST5674,Jenna Coleman,Keyboard,Accessories,2.0,1117.64,2024-10-03,East,Bank Transfer,28.68,bhorton@example.org
+ORD009393,CUST8734,George Romero,Charger,Accessories,5.0,1584.15,2024-10-04,South,Bank Transfer,34.62,millerdavid@example.com
+ORD009394,CUST5590,Jamie Gonzales,Charger,Accessories,8.0,204.21,2024-09-13,West,Bank Transfer,7.07,alivingston@example.org
+ORD009395,CUST2650,Patricia Juarez,Router,Audio,8.0,415.49,2024-10-01,Central,PayPal,20.4,mccannlaura@example.org
+ORD009396,CUST8059,Jennifer Bond,Monitor,Electronics,2.0,1405.62,2024-09-03,Central,PayPal,22.41,amy57@example.net
+ORD009397,CUST4028,Jessica Jones,Hard Drive,Accessories,3.0,27.34,2024-09-28,East,Bank Transfer,11.71,michellejennings@example.org
+ORD009398,CUST5133,Nicole Hardin,USB Cable,Computing,9.0,25.27,2024-10-10,West,Cash,15.79,gilmorejohn@example.org
+ORD009399,CUST9049,Daniel Jones,Hard Drive,Computing,7.0,770.59,2024-09-16,East,Bank Transfer,15.65,travis69@example.com
+ORD009400,CUST6956,Elizabeth Brown,Hard Drive,Electronics,9.0,1736.27,2024-10-02,Central,PayPal,41.47,amy61@example.com
+ORD009401,CUST6476,Justin Smith,Headphones,Audio,4.0,1962.0,2024-10-14,West,PayPal,35.93,johnsonkevin@example.org
+ORD009402,CUST5986,Daniel Gomez,Laptop,Computing,7.0,1305.26,2024-10-02,East,Bank Transfer,46.52,gdouglas@example.com
+ORD009403,CUST2827,Alexandra Ward,Tablet,Electronics,,1901.34,2024-09-12,South,Bank Transfer,18.95,jocelynhill@example.net
+ORD009404,CUST2587,Jacqueline Lee,Hard Drive,Computing,7.0,1697.77,2024-10-10,West,Cash,44.67,noblenatalie@example.org
+ORD009405,CUST1223,Erica Mcclain,USB Cable,Electronics,5.0,415.73,2024-09-10,South,PayPal,43.87,arich@example.net
+ORD009406,CUST3134,Clinton Murphy,Headphones,Computing,6.0,817.44,2024-09-09,West,Bank Transfer,25.16,charlessmith@example.com
+ORD009407,CUST6426,Thomas Gaines,Headphones,Audio,4.0,1253.55,2024-10-02,Central,Credit Card,33.34,branchjeremiah@example.net
+ORD009408,CUST6907,Mrs. Kelly Robinson DVM,Hard Drive,Audio,9.0,316.19,2024-09-13,West,Bank Transfer,31.91,elizabeth99@example.com
+ORD009409,CUST6920,Jean Garcia,Laptop,Computing,4.0,637.19,2024-10-03,South,PayPal,18.85,ibarrathomas@example.org
+ORD009410,CUST9664,Vanessa Lopez,Camera,Computing,9.0,1516.66,2024-10-01,East,Credit Card,16.79,pattersontiffany@example.org
+ORD009411,CUST7088,Michael Dixon,Printer,Storage,9.0,699.79,2024-10-06,central,Credit Card,12.6,aguirreteresa@example.com
+ORD009412,CUST4903,Michael Carlson,Printer,Accessories,5.0,1853.04,2024-09-13,South,Credit Card,42.69,james45@example.com
+ORD009413,CUST5521,Nicole Newman,Router,Audio,9.0,823.04,2024-09-10,north,Cash,29.01,esalazar@example.org
+ORD009414,CUST4441,Dean Barber,Keyboard,Computing,9.0,451.99,2024-10-12,west,Bank Transfer,20.23,shawcandice@example.org
+ORD009415,CUST7292,Leslie Sherman,Monitor,Accessories,3.0,432.87,2024-10-05,North,Credit Card,27.95,kmoore@example.com
+ORD009416,CUST2429,David Baldwin,Smartphone,Computing,3.0,,2024-09-16,South,Cash,8.63,urodriguez@example.net
+ORD009417,CUST2742,Timothy Smith,Speaker,Accessories,4.0,746.4,2024-10-13,North,PayPal,9.77,melissasantiago@example.org
+ORD009418,CUST3137,Melanie Page,Tablet,Accessories,8.0,486.7,2024-09-01,South,Credit Card,39.17,torressara@example.net
+ORD009419,CUST2971,Timothy Morse,Camera,Audio,3.0,1392.62,2024-09-20,Central,Bank Transfer,45.56,mcintyregary@example.org
+ORD009420,CUST1672,Monica Castro,Smartphone,Storage,2.0,852.04,2024-09-28,east,Credit Card,19.41,randyhill@example.com
+ORD009421,CUST4120,Michelle Hicks,Monitor,Electronics,6.0,1694.44,2024-10-07,East,PayPal,23.41,vanessa76@example.org
+ORD009422,CUST4160,Mike Ramirez,Headphones,Computing,3.0,1105.16,2024-09-26,West,PayPal,21.82,warddonald@example.com
+ORD009423,CUST8303,Dr. Heidi Joseph,Camera,Accessories,9.0,1944.79,2024-10-08,Central,Credit Card,26.56,jakewoodard@example.com
+ORD009424,CUST2616,Emily White,Tablet,Storage,9.0,758.91,2024-09-15,North,Bank Transfer,23.63,robin54@example.com
+ORD009425,CUST2226,Lorraine Moore,Laptop,Accessories,6.0,575.69,2024-10-12,Central,Cash,22.38,rpeters@example.org
+ORD009426,CUST9955,Jamie Aguilar,Smartphone,Computing,5.0,1294.78,2024-09-15,North,Credit Card,34.7,floresryan@example.net
+ORD009427,CUST6618,Phillip Walker,Hard Drive,Electronics,2.0,1421.39,2024-09-12,Central,PayPal,17.25,henryamanda@example.net
+ORD009428,CUST5939,Stephanie Soto,Mouse,Audio,8.0,49.66,2024-09-11,East,Cash,47.42,matthewpruitt@example.org
+ORD009429,CUST8769,William Graham,USB Cable,Electronics,3.0,1344.05,2024-10-06,West,Bank Transfer,18.88,wball@example.com
+ORD009430,CUST4309,Kristen Reed,Monitor,Audio,5.0,375.14,2024-09-26,East,Credit Card,14.66,tgeorge@example.net
+ORD009431,CUST9741,Andrew Warner,Router,Accessories,4.0,1918.37,2024-10-01,East,PayPal,48.74,uyoder@example.net
+ORD009432,CUST3517,Kyle Jones,USB Cable,Storage,3.0,1158.79,2024-09-01,Central,Cash,15.3,campbelljonathan@example.org
+ORD009433,CUST1717,Robert Bell,Camera,Audio,3.0,267.24,2024-09-08,North,Debit Card,29.15,haroldgonzalez@example.org
+ORD009434,CUST3094,Alison Gallagher,Router,Accessories,9.0,,2024-09-16,Central,Cash,19.8,cynthia91@example.com
+ORD009435,CUST4140,Scott Norton,Headphones,Computing,2.0,1761.12,2024-10-14,north,PayPal,8.49,tracyanderson@example.net
+ORD009436,CUST7851,Brittany Campos,Keyboard,Computing,3.0,1703.63,2024-09-13,South,PayPal,47.88,william15@example.net
+ORD009437,CUST5137,Alicia Gilmore,Speaker,Storage,5.0,877.23,2024-09-25,West,Debit Card,21.84,vflores@example.net
+ORD009438,CUST6690,Kathy Grant,Charger,Storage,4.0,189.59,2024-10-07,North,Debit Card,34.02,lindaacevedo@example.com
+ORD009439,CUST6996,Samantha Santana,Laptop,Computing,9.0,789.72,2024-09-05,south,Debit Card,43.8,andrewwilson@example.net
+ORD009440,CUST8347,Ryan Jacobs,Camera,Computing,5.0,1524.88,2024-10-03,West,Bank Transfer,29.88,chelseaadams@example.com
+ORD009441,CUST2923,Mark Ross,Headphones,Audio,5.0,1328.39,2024-09-09,North,PayPal,37.08,warrenluke@example.org
+ORD009442,CUST8145,Heather Taylor,Camera,Storage,7.0,1732.48,2024-09-23,East,Credit Card,40.31,alicia00@example.com
+ORD009443,CUST2109,Brooke Collier,Printer,Computing,4.0,1506.36,2024-09-27,West,Bank Transfer,22.17,fosteralexander@example.net
+ORD009444,CUST8910,Laurie Rodriguez,Monitor,Audio,5.0,670.98,2024-09-01,West,PayPal,33.29,ibenitez@example.com
+ORD009445,CUST7864,Tonya Greer,Hard Drive,Accessories,1.0,692.8,2024-10-11,Central,Cash,14.27,romerodavid@example.org
+ORD009446,CUST9581,Emily Clarke,Keyboard,Storage,7.0,1301.14,2024-10-09,West,Debit Card,7.49,cynthiawilliams@example.net
+ORD009447,CUST9255,Theresa Lang,Tablet,Storage,4.0,631.37,2024-09-20,Central,Cash,49.4,taylorhall@example.com
+ORD009448,CUST1358,Ryan Marshall,USB Cable,Computing,2.0,1737.43,2024-09-19,South,Credit Card,9.17,angelaburke@example.org
+ORD009449,CUST3735,Adrian Brown,Smartphone,Computing,7.0,666.15,2024-09-13,West,Bank Transfer,24.29,troy26@example.net
+ORD009450,CUST5491,John Grant,Mouse,Computing,8.0,986.03,2024-10-07,North,Cash,8.03,imoore@example.org
+ORD009451,CUST3112,Lindsay Harris,Speaker,Computing,9.0,101.75,2024-09-16,West,Credit Card,46.52,tracy15@example.com
+ORD009452,CUST5745,Daniel Roth,Speaker,Electronics,8.0,250.28,2024-09-27,West,Cash,9.91,hhall@example.com
+ORD009453,CUST1744,Steven White,Tablet,Computing,8.0,277.67,2024-09-18,North,PayPal,40.39,john63@example.net
+ORD009454,CUST1996,Vanessa Mcdonald,USB Cable,Accessories,8.0,698.74,2024-10-02,West,Cash,37.21,yryan@example.net
+ORD009455,CUST4116,Rebecca Davis,Smartwatch,Computing,7.0,247.38,2024-09-20,Central,Debit Card,7.03,walkerdarren@example.net
+ORD009456,CUST7512,Denise Simpson,Mouse,Computing,2.0,922.89,2024-10-10,North,Debit Card,37.46,john68@example.org
+ORD009457,CUST9110,Alice Hernandez,Charger,Accessories,2.0,549.99,2024-09-24,East,PayPal,48.62,lindarobertson@example.org
+ORD009458,CUST9723,Samuel Roberts,Monitor,Audio,,556.54,2024-10-09,West,Bank Transfer,28.45,robertjones@example.com
+ORD009459,CUST9412,Amy Mccarty,Tablet,Accessories,1.0,,2024-09-27,West,Debit Card,18.03,jrodriguez@example.org
+ORD009460,CUST2228,Frank Black,Monitor,Storage,1.0,1710.01,2024-10-04,Central,Cash,29.52,williamsjames@example.net
+ORD009461,CUST3711,Erica Ford,Charger,Accessories,7.0,1527.26,2024-09-19,North,Debit Card,10.45,nicholas41@example.com
+ORD009462,CUST8172,Victoria Johnson,Tablet,Storage,6.0,1769.3,2024-09-26,West,PayPal,48.02,rkelley@example.com
+ORD009463,CUST9344,Robert Huber,Headphones,Electronics,6.0,1980.5,2024-09-30,Central,Bank Transfer,21.44,adriana87@example.com
+ORD009464,CUST7293,Ronald Galvan,Tablet,Accessories,8.0,38.02,2024-09-09,East,PayPal,25.57,rosevega@example.org
+ORD009465,CUST7393,Andrew Harrington,Smartwatch,Audio,4.0,1389.93,2024-09-20,East,Cash,23.06,emilysmith@example.net
+ORD009466,CUST7567,Christina Becker,Router,Electronics,5.0,253.73,2024-10-07,Central,Debit Card,6.25,rebeccamiller@example.net
+ORD009467,CUST5448,April Kaufman,Charger,Computing,5.0,1874.65,2024-09-25,North,Cash,6.55,oallen@example.org
+ORD009468,CUST4390,William Hood,Monitor,Audio,6.0,466.05,2024-09-18,West,Debit Card,30.31,fergusonjason@example.com
+ORD009469,CUST4015,Kimberly Ward,Smartwatch,Accessories,1.0,710.3,2024-10-05,Central,Debit Card,27.6,dickersonnicholas@example.org
+ORD009470,CUST1058,Michael Donovan,Speaker,Accessories,4.0,1958.43,2024-09-16,Central,Credit Card,49.39,wesleylawrence@example.com
+ORD009471,CUST3621,Michelle Gonzalez,Hard Drive,Audio,3.0,1736.5,2024-09-06,central,PayPal,16.85,tiffanycompton@example.org
+ORD009472,CUST4568,Joshua Gomez,Headphones,Computing,7.0,109.65,2024-09-08,south,Credit Card,21.58,brianphillips@example.org
+ORD009473,CUST1145,Andrea Anderson,Router,Computing,1.0,108.97,2024-09-24,East,Cash,49.45,mdavis@example.org
+ORD009474,CUST9401,Yesenia Reese,Mouse,Electronics,2.0,1640.57,2024-10-08,South,Cash,7.15,jhinton@example.net
+ORD009475,CUST8461,Donna Morris,Smartphone,Audio,8.0,155.61,2024-10-13,Central,Bank Transfer,33.92,timothy01@example.com
+ORD009476,CUST9254,Ashley Stokes,Camera,Storage,,1705.83,2024-09-03,East,Debit Card,9.57,kkennedy@example.com
+ORD009477,CUST9602,Carrie Pacheco,Router,Audio,9.0,1850.44,2024-10-06,West,Credit Card,47.59,erik63@example.net
+ORD009478,CUST5240,Alison Pham,Smartwatch,Computing,4.0,63.28,2024-09-05,West,Bank Transfer,17.96,martinmary@example.com
+ORD009479,CUST5971,Andrea Jackson,Monitor,Computing,3.0,452.48,2024-09-06,South,Credit Card,41.63,moodydillon@example.net
+ORD009480,CUST4609,Allen Greene,Monitor,Electronics,4.0,62.0,2024-09-26,south,Cash,46.01,ncortez@example.net
+ORD009481,CUST5855,John Middleton,Laptop,Audio,9.0,160.49,2024-10-05,East,Bank Transfer,43.12,lhamilton@example.net
+ORD009482,CUST5399,Kristy Smith,Printer,Accessories,7.0,1075.59,2024-09-10,West,PayPal,30.06,rayjames@example.com
+ORD009483,CUST2951,Julie Haynes,USB Cable,Storage,4.0,1464.64,2024-09-21,South,Bank Transfer,48.8,hoodamy@example.org
+ORD009484,CUST3803,Willie White,Router,Audio,7.0,967.27,2024-09-03,Central,Debit Card,35.45,douglasmichael@example.com
+ORD009485,CUST4668,Ryan Williams,Monitor,Storage,8.0,781.7,2024-09-20,Central,Cash,40.38,vlewis@example.org
+ORD009486,CUST1747,Robin Cook,Tablet,Audio,8.0,426.12,2024-09-11,South,PayPal,15.99,davidgrimes@example.net
+ORD009487,CUST9741,Michael Pratt,Smartphone,Computing,6.0,485.36,2024-10-09,north,Cash,23.83,troy30@example.org
+ORD009488,CUST4902,Amanda Greene,Printer,Storage,1.0,1171.46,2024-10-13,South,Debit Card,31.92,josechambers@example.com
+ORD009489,CUST5781,Ryan Floyd,Mouse,Audio,3.0,1713.83,2024-10-06,North,Cash,11.56,susan82@example.com
+ORD009490,CUST1640,Stanley Haynes,Headphones,Accessories,6.0,818.66,2024-09-25,West,PayPal,48.46,meltontiffany@example.net
+ORD009491,CUST3427,Kari Marshall,Mouse,Computing,1.0,1880.21,2024-09-01,South,Bank Transfer,9.94,michaelmcdonald@example.org
+ORD009492,CUST5550,Lorraine Barnes,Monitor,Accessories,5.0,119.39,2024-10-09,West,Bank Transfer,37.98,rshelton@example.org
+ORD009493,CUST3178,Ian Jensen,Hard Drive,Electronics,2.0,1661.14,2024-10-04,South,Bank Transfer,7.61,rodriguezjenna@example.org
+ORD009494,CUST5430,Bethany Harris,Smartwatch,Electronics,1.0,687.93,2024-10-02,South,PayPal,9.62,judith27@example.org
+ORD009495,CUST1844,Rebecca Lin,Hard Drive,Electronics,3.0,1739.62,2024-10-06,Central,Bank Transfer,33.05,brandonhudson@example.com
+ORD009496,CUST5079,Benjamin Davis,Printer,Computing,2.0,1840.11,2024-09-16,central,Credit Card,25.36,mendezdiane@example.com
+ORD009497,CUST4440,Erika Gordon,Speaker,Accessories,6.0,1405.6,2024-09-17,North,Credit Card,5.16,fordjustin@example.net
+ORD009498,CUST9758,Thomas Miller,Monitor,Audio,6.0,720.42,2024-09-15,West,Bank Transfer,22.71,banderson@example.com
+ORD009499,CUST2903,Kimberly Gibbs,Tablet,Computing,7.0,922.55,2024-09-18,east,Debit Card,16.25,acastillo@example.com
+ORD009500,CUST1022,Troy Vega,Speaker,Audio,7.0,1110.71,2024-09-20,North,PayPal,44.22,courtneycarlson@example.org
+ORD009501,CUST6692,Debra Jones,Speaker,Computing,5.0,932.76,2024-10-05,South,Debit Card,36.86,frank59@example.net
+ORD009502,CUST7047,Jennifer Lewis,Keyboard,Storage,3.0,1585.64,2024-09-17,South,Cash,38.19,tonicordova@example.org
+ORD009503,CUST6317,Dennis Bryan,Tablet,Electronics,6.0,1546.7,2024-09-06,Central,Debit Card,47.79,vanessaarmstrong@example.org
+ORD009504,CUST2363,Lisa Meyer,Camera,Electronics,3.0,41.1,2024-09-17,North,Debit Card,36.94,braunjennifer@example.com
+ORD009505,CUST9999,Evan Williams,Speaker,Storage,5.0,316.89,2024-09-14,South,Debit Card,12.23,olivia51@example.com
+ORD009506,CUST5326,Vanessa Garrett,USB Cable,Accessories,3.0,737.27,2024-10-01,West,Bank Transfer,47.18,travis23@example.net
+ORD009507,CUST3189,Dana Sanchez,Keyboard,Electronics,6.0,1350.08,2024-09-05,East,Cash,10.09,jason66@example.net
+ORD009508,CUST7690,Sherry Vincent,Charger,Electronics,4.0,471.71,2024-10-11,East,Cash,13.67,ncampbell@example.net
+ORD009509,CUST5831,Patrick Gomez,Router,Accessories,9.0,656.4,2024-09-14,West,Bank Transfer,17.83,cynthia50@example.org
+ORD009510,CUST6318,Douglas Fernandez,Headphones,Accessories,2.0,932.76,2024-09-09,North,Credit Card,12.88,michaeladams@example.net
+ORD009511,CUST1938,Anthony Powers,Headphones,Storage,7.0,1185.67,2024-09-11,North,Credit Card,5.82,warnermary@example.com
+ORD009512,CUST1170,Nancy Simpson,Router,Electronics,5.0,1805.15,2024-10-04,east,Cash,25.66,shanenixon@example.com
+ORD009513,CUST6824,Todd Fuentes,Printer,Storage,9.0,1612.38,2024-09-27,East,PayPal,35.96,weberphillip@example.org
+ORD009514,CUST4592,Christopher Brown,USB Cable,Computing,5.0,728.68,2024-09-21,West,Bank Transfer,23.96,gibsonmary@example.net
+ORD009515,CUST5582,Linda Lee,Smartwatch,Accessories,5.0,1539.67,2024-09-04,east,Debit Card,15.56,ricky39@example.net
+ORD009516,CUST3895,Michelle Kramer MD,Hard Drive,Accessories,2.0,1667.98,2024-09-15,west,PayPal,44.73,imccullough@example.org
+ORD009517,CUST5194,Jason Payne,Mouse,Electronics,3.0,1052.31,2024-09-16,West,Credit Card,22.47,franklinvanessa@example.net
+ORD009518,CUST1256,Alexis Lewis,Router,Audio,6.0,,2024-09-02,Central,Cash,42.75,heather63@example.net
+ORD009519,CUST9804,Katrina Rogers,Smartwatch,Storage,4.0,1887.04,2024-09-30,Central,Credit Card,13.03,jeffery39@example.net
+ORD009520,CUST2743,Brian Wright,Charger,Accessories,3.0,1925.1,2024-09-15,South,Cash,20.0,pjones@example.com
+ORD009521,CUST7258,Evan Fuentes,Laptop,Accessories,5.0,461.58,2024-09-07,West,Bank Transfer,41.16,virginiagraham@example.net
+ORD009522,CUST5216,Sharon Larsen,Router,Electronics,9.0,1573.56,2024-09-11,West,Cash,6.37,sarahwallace@example.net
+ORD009523,CUST4377,Brianna Bennett,Monitor,Electronics,3.0,98.83,2024-10-01,south,PayPal,46.42,dbrewer@example.com
+ORD009524,CUST8244,Christine Moore,Monitor,Audio,7.0,,2024-10-02,Central,PayPal,22.85,austinmegan@example.net
+ORD009525,CUST4614,Jason Smith,Keyboard,Computing,,713.51,2024-09-27,West,PayPal,49.01,zunigadanielle@example.net
+ORD009526,CUST6312,Peter Powers,Tablet,Computing,4.0,933.67,2024-09-09,North,PayPal,36.56,elang@example.com
+ORD009527,CUST5403,Scott Jones,Router,Electronics,7.0,1099.92,2024-09-08,East,Debit Card,47.72,kpena@example.org
+ORD009528,CUST4341,Justin Soto,Router,Audio,7.0,766.47,2024-10-09,East,Credit Card,7.98,debra05@example.com
+ORD009529,CUST7479,Samantha Lynch,Camera,Electronics,3.0,271.53,2024-09-18,South,Bank Transfer,37.49,rfreeman@example.org
+ORD009530,CUST3550,Richard Mcknight,Hard Drive,Computing,1.0,700.06,2024-10-08,Central,Bank Transfer,44.4,david74@example.org
+ORD009531,CUST8308,Louis Gallagher,Charger,Storage,4.0,1646.49,2024-09-25,East,Bank Transfer,49.44,mayerdebra@example.net
+ORD009532,CUST4796,Alex Carter,Charger,Accessories,,682.04,2024-09-04,South,Credit Card,6.5,gregory71@example.com
+ORD009533,CUST8109,Benjamin Howard,Printer,Accessories,7.0,1191.12,2024-09-13,South,Cash,8.74,leemegan@example.com
+ORD009534,CUST7039,Steven Hernandez,Mouse,Audio,6.0,1366.85,2024-10-05,central,Bank Transfer,37.93,angela67@example.net
+ORD009535,CUST3430,Jennifer Mclean,Keyboard,Computing,5.0,1469.14,2024-09-02,Central,Bank Transfer,6.75,bakerjeffrey@example.com
+ORD009536,CUST8848,Heather Washington,Headphones,Audio,1.0,984.16,2024-09-05,North,Debit Card,5.51,meganmiller@example.com
+ORD009537,CUST2535,Rachel Torres,Keyboard,Audio,4.0,,2024-10-01,south,Bank Transfer,29.53,peggy90@example.net
+ORD009538,CUST9125,Monica King,Camera,Audio,3.0,,2024-09-01,South,Bank Transfer,28.83,anorris@example.org
+ORD009539,CUST3973,Kenneth Graham,Headphones,Accessories,3.0,532.44,2024-09-06,North,Cash,32.61,miguelfrost@example.net
+ORD009540,CUST8526,Scott Fox,Camera,Audio,1.0,688.48,2024-10-03,West,Bank Transfer,5.63,angelaglenn@example.com
+ORD009541,CUST4031,Lisa Turner,Charger,Computing,3.0,1551.17,2024-09-06,Central,Bank Transfer,27.65,jacksonmark@example.org
+ORD009542,CUST3885,Kathryn Hughes,Camera,Computing,8.0,1530.82,2024-09-29,North,Credit Card,17.9,josejones@example.org
+ORD009543,CUST4094,Benjamin Salas,Headphones,Storage,4.0,1794.42,2024-09-02,East,Debit Card,39.02,jacksonarthur@example.org
+ORD009544,CUST9036,Joseph Phelps,Mouse,Computing,7.0,82.95,2024-09-17,South,Credit Card,20.67,charlesjohnson@example.net
+ORD009545,CUST3955,Sarah Gonzales,Smartwatch,Accessories,2.0,1751.02,2024-09-02,South,Bank Transfer,21.05,eduardorose@example.net
+ORD009546,CUST5621,Pamela Lawson,Laptop,Computing,7.0,1587.77,2024-10-03,central,Debit Card,34.44,stephenfigueroa@example.net
+ORD009547,CUST1344,Jason Pierce,Keyboard,Electronics,6.0,1057.78,2024-09-15,West,Cash,34.73,amcintosh@example.org
+ORD009548,CUST6081,Andrew Lopez,Printer,Audio,8.0,,2024-10-06,West,Credit Card,7.62,eddiegonzalez@example.org
+ORD009549,CUST3669,Jeffrey Marshall,Charger,Storage,8.0,1097.26,2024-09-15,Central,Cash,33.17,wintersalexander@example.org
+ORD009550,CUST3911,Emily Wilson,Printer,Electronics,8.0,400.77,2024-10-06,Central,Bank Transfer,34.6,amymorris@example.org
+ORD009551,CUST7458,Christie Harvey,Speaker,Computing,4.0,1930.46,2024-09-09,West,Bank Transfer,25.59,josephwilliams@example.org
+ORD009552,CUST4077,Lori Navarro,Smartwatch,Computing,9.0,1422.27,2024-10-03,Central,Debit Card,42.25,josephwebb@example.com
+ORD009553,CUST2137,Richard Leach,Smartwatch,Audio,8.0,1198.92,2024-09-27,West,Cash,5.41,zwilliams@example.com
+ORD009554,CUST3351,Jeffrey Morris,Camera,Audio,4.0,1629.7,2024-09-05,North,Bank Transfer,48.58,johnvazquez@example.net
+ORD009555,CUST2180,Zachary Hunt,Printer,Accessories,2.0,1072.37,2024-09-21,South,Cash,21.92,fieldstammy@example.net
+ORD009556,CUST7986,Eugene Watson,USB Cable,Storage,1.0,135.55,2024-09-15,central,Cash,31.81,lingregory@example.com
+ORD009557,CUST5018,Joseph Owens,Charger,Accessories,,529.9,2024-09-16,East,Debit Card,6.54,wilcoxlori@example.com
+ORD009558,CUST8455,Terri Becker,Monitor,Computing,,1963.66,2024-09-25,East,Debit Card,36.9,chambersangela@example.org
+ORD009559,CUST7594,Shannon Anderson,Printer,Storage,5.0,1704.0,2024-10-04,East,Bank Transfer,29.47,kimmiranda@example.net
+ORD009560,CUST2642,Kathryn Crawford,Tablet,Storage,2.0,1856.04,2024-10-05,West,Bank Transfer,48.22,stephenmartin@example.net
+ORD009561,CUST9630,Christopher Martin,Hard Drive,Accessories,4.0,210.09,2024-09-02,North,Cash,24.01,vmartin@example.com
+ORD009562,CUST3249,Virginia Deleon,Monitor,Computing,8.0,508.02,2024-10-02,North,Credit Card,37.48,barbaralopez@example.com
+ORD009563,CUST1193,Rebecca Smith,Tablet,Computing,1.0,141.46,2024-10-07,Central,Bank Transfer,8.34,leslie74@example.org
+ORD009564,CUST2633,Frank Frederick,Mouse,Accessories,,,2024-09-26,north,Cash,7.9,burgesspatrick@example.com
+ORD009565,CUST7191,Carlos Hanson,USB Cable,Storage,2.0,361.01,2024-09-06,East,Cash,47.71,sloanmercedes@example.net
+ORD009566,CUST7291,Brandi Whitehead,Smartwatch,Storage,5.0,829.53,2024-09-02,North,PayPal,16.4,robert32@example.net
+ORD009567,CUST1339,Brian Chapman,Printer,Electronics,2.0,550.68,2024-10-01,Central,PayPal,46.06,jenkinssharon@example.net
+ORD009568,CUST2802,Erin Dixon,Smartwatch,Accessories,8.0,1861.82,2024-10-06,South,Credit Card,8.94,davidtravis@example.net
+ORD009569,CUST1222,Shawn Jones,Smartphone,Computing,3.0,1223.02,2024-09-20,east,Debit Card,33.7,kathleenschmidt@example.org
+ORD009570,CUST1716,Jennifer Smith,Charger,Electronics,3.0,1602.21,2024-10-04,West,Credit Card,29.82,yfranklin@example.net
+ORD009571,CUST3165,Mike Rodriguez,Laptop,Accessories,8.0,1210.64,2024-09-11,East,Credit Card,48.48,teresa45@example.com
+ORD009572,CUST5068,Anthony Clark,Tablet,Storage,1.0,1231.29,2024-09-17,Central,Bank Transfer,23.18,josephhansen@example.com
+ORD009573,CUST2369,Veronica Wright,Mouse,Audio,4.0,775.69,2024-09-18,East,Cash,7.18,david23@example.com
+ORD009574,CUST5385,James Johnson,Headphones,Accessories,7.0,490.17,2024-09-05,North,Credit Card,26.33,ezuniga@example.com
+ORD009575,CUST3336,Melissa Hernandez,Speaker,Storage,5.0,707.19,2024-09-29,Central,Debit Card,42.09,marywhite@example.org
+ORD009576,CUST1221,Meghan Harris,Speaker,Audio,3.0,600.99,2024-09-24,Central,Cash,7.36,harpersteven@example.net
+ORD009577,CUST1153,Ryan Gill,Hard Drive,Computing,8.0,1387.38,2024-10-08,South,Bank Transfer,6.63,teresafields@example.net
+ORD009578,CUST2742,Scott Gutierrez,Keyboard,Audio,5.0,854.36,2024-09-07,east,PayPal,41.98,mason04@example.com
+ORD009579,CUST9886,David Boone,Headphones,Computing,6.0,1107.52,2024-09-20,east,Credit Card,42.08,joshuadouglas@example.org
+ORD009580,CUST6544,Casey Young,Tablet,Audio,1.0,1545.54,2024-09-10,East,Cash,14.0,garrett73@example.net
+ORD009581,CUST2392,Brent Bennett,Router,Storage,3.0,544.84,2024-09-15,Central,PayPal,34.59,newmankatrina@example.net
+ORD009582,CUST4314,Anthony Johnson,Tablet,Electronics,4.0,856.51,2024-10-05,North,Bank Transfer,7.89,wrightcynthia@example.net
+ORD009583,CUST3281,Cindy Kim,Mouse,Computing,4.0,1046.65,2024-09-14,South,Debit Card,39.45,omiles@example.net
+ORD009584,CUST8871,Paige Moore,Mouse,Accessories,5.0,122.74,2024-09-18,South,Bank Transfer,18.73,kelly00@example.org
+ORD009585,CUST8279,Timothy Smith,USB Cable,Audio,9.0,317.93,2024-09-16,West,Debit Card,15.37,alanmoore@example.net
+ORD009586,CUST3672,Peter Howard,Laptop,Accessories,4.0,142.0,2024-09-21,South,Debit Card,35.49,jcarrillo@example.net
+ORD009587,CUST6036,Ryan Bates,Camera,Computing,7.0,1508.47,2024-09-19,East,Debit Card,46.02,grichards@example.org
+ORD009588,CUST6435,Courtney Pineda,Headphones,Computing,8.0,611.01,2024-10-11,West,Bank Transfer,6.87,arojas@example.com
+ORD009589,CUST8846,Rodney Jones,Smartwatch,Audio,7.0,854.42,2024-09-27,West,Credit Card,11.47,kjohnson@example.com
+ORD009590,CUST3531,Stephanie Martin,USB Cable,Accessories,2.0,1349.88,2024-09-08,North,PayPal,16.51,cynthiatownsend@example.org
+ORD009591,CUST4994,Adriana Montes,Smartphone,Electronics,1.0,1933.47,2024-09-15,South,Cash,46.75,tonyabrown@example.org
+ORD009592,CUST1915,Kristy Miller,Monitor,Electronics,5.0,1625.1,2024-09-24,South,Credit Card,44.47,robinsonalexander@example.org
+ORD009593,CUST9905,Allen Johnston,Mouse,Electronics,8.0,130.66,2024-09-21,East,Credit Card,45.82,brownbrandon@example.net
+ORD009594,CUST5382,Chelsea Freeman,Charger,Electronics,1.0,622.57,2024-09-28,North,Cash,22.03,lorimercado@example.org
+ORD009595,CUST9906,Rachel Bryant,Tablet,Electronics,2.0,113.36,2024-09-07,Central,Cash,15.42,gonzalezsusan@example.net
+ORD009596,CUST3016,Jon Rivera,USB Cable,Audio,,138.34,2024-10-04,Central,PayPal,13.62,vhunt@example.org
+ORD009597,CUST1347,Jessica Sanders,Speaker,Electronics,,268.86,2024-10-05,Central,Credit Card,44.69,daniel89@example.org
+ORD009598,CUST1729,Bobby Hayes,Keyboard,Computing,1.0,653.02,2024-10-11,West,PayPal,15.41,drichardson@example.org
+ORD009599,CUST2684,Natalie Chaney,Keyboard,Computing,8.0,475.28,2024-09-16,Central,Credit Card,28.89,sthompson@example.org
+ORD009600,CUST9923,Brian Massey,Monitor,Audio,3.0,714.7,2024-09-26,East,Cash,19.93,sandra55@example.org
+ORD009601,CUST5861,Dustin Meza,Charger,Electronics,4.0,1646.86,2024-10-12,Central,Debit Card,27.45,ewilliams@example.net
+ORD009602,CUST2680,Shirley Stafford,USB Cable,Audio,5.0,1598.6,2024-09-13,South,PayPal,20.56,stewartkevin@example.org
+ORD009603,CUST9381,Warren Greene,Tablet,Audio,9.0,711.86,2024-09-18,North,PayPal,18.18,wardebony@example.org
+ORD009604,CUST7804,Todd Jones,Charger,Storage,5.0,1325.08,2024-09-29,North,Debit Card,24.23,terrancehorton@example.net
+ORD009605,CUST3323,Joshua Vaughan,Smartwatch,Computing,6.0,,2024-09-25,South,Credit Card,19.98,qmurphy@example.net
+ORD009606,CUST1019,Alexis Davis,Mouse,Accessories,7.0,781.73,2024-09-07,North,Debit Card,42.79,qlewis@example.org
+ORD009607,CUST4675,Michael Bell,Laptop,Audio,5.0,1356.62,2024-09-08,North,Debit Card,31.13,sandra66@example.org
+ORD009608,CUST1393,Donald West,Speaker,Audio,5.0,778.48,2024-09-03,South,Bank Transfer,12.93,todd94@example.net
+ORD009609,CUST4713,Christopher Baker,Printer,Audio,2.0,1105.72,2024-09-18,East,Credit Card,15.62,eric09@example.org
+ORD009610,CUST7998,Ashley Cortez,USB Cable,Electronics,2.0,244.6,2024-09-03,West,Debit Card,7.41,rodriguezkelly@example.org
+ORD009611,CUST7314,Mark Duncan,Headphones,Accessories,6.0,1085.0,2024-09-06,Central,Debit Card,18.49,richmondryan@example.org
+ORD009612,CUST3414,Andrew Reynolds,USB Cable,Electronics,6.0,1488.12,2024-10-04,South,Bank Transfer,35.13,vacosta@example.com
+ORD009613,CUST6788,Briana Collins,Keyboard,Electronics,6.0,1778.52,2024-09-05,South,Bank Transfer,13.23,qbanks@example.net
+ORD009614,CUST5699,Deborah Reynolds,Mouse,Accessories,3.0,308.15,2024-09-19,North,Bank Transfer,9.46,alexnelson@example.net
+ORD009615,CUST4700,Robert Jones,Monitor,Storage,9.0,830.84,2024-09-02,Central,Cash,19.45,sarajohnson@example.net
+ORD009616,CUST7303,Anthony Rice,Mouse,Computing,7.0,980.58,2024-09-02,West,PayPal,32.56,watsonmary@example.org
+ORD009617,CUST2841,Francis Hernandez,Charger,Computing,4.0,,2024-09-07,West,Bank Transfer,26.28,kimporter@example.org
+ORD009618,CUST9057,Joanne Berry,Speaker,Computing,9.0,526.69,2024-09-21,South,Credit Card,19.95,david81@example.org
+ORD009619,CUST3778,Randy Lee,Charger,Electronics,4.0,344.67,2024-09-26,East,Cash,44.73,stephanie88@example.org
+ORD009620,CUST2804,Matthew Spears,Mouse,Electronics,3.0,296.71,2024-09-15,East,PayPal,26.09,christopher47@example.net
+ORD009621,CUST4678,Barbara Robinson,Router,Electronics,1.0,323.27,2024-10-03,south,Cash,25.48,ashleyhumphrey@example.org
+ORD009622,CUST2666,Sharon Sellers,Headphones,Storage,4.0,1741.13,2024-09-29,East,Bank Transfer,6.42,jeffrey99@example.net
+ORD009623,CUST5617,Robert Roberson,Smartphone,Electronics,3.0,1245.69,2024-09-22,Central,Debit Card,33.77,higginsdonna@example.com
+ORD009624,CUST6854,Nathan Fritz,Tablet,Accessories,3.0,850.71,2024-09-24,east,Debit Card,25.67,thernandez@example.com
+ORD009625,CUST2249,Juan Maxwell,Monitor,Electronics,6.0,1735.6,2024-09-23,Central,Cash,11.53,ppierce@example.org
+ORD009626,CUST6467,Bradley Kent,Camera,Electronics,9.0,,2024-10-13,East,PayPal,15.97,colemanjennifer@example.org
+ORD009627,CUST2939,Sheila Steele,Tablet,Audio,1.0,1856.86,2024-09-24,West,PayPal,14.11,twilson@example.org
+ORD009628,CUST6906,Brooke Wilson,Mouse,Accessories,9.0,1521.56,2024-09-22,South,Credit Card,10.49,othomas@example.net
+ORD009629,CUST2389,Daniel Miller,Printer,Audio,2.0,56.82,2024-10-06,Central,Bank Transfer,24.6,elizabeth91@example.com
+ORD009630,CUST1710,Claire Dean,Hard Drive,Audio,3.0,933.85,2024-09-06,West,Debit Card,21.35,jacquelineberry@example.net
+ORD009631,CUST3475,Alexander Carter,Smartphone,Electronics,9.0,1687.44,2024-09-29,South,PayPal,21.21,edwinward@example.com
+ORD009632,CUST3917,Lisa Dickerson,Monitor,Storage,8.0,801.94,2024-09-09,West,Credit Card,16.32,jessica05@example.net
+ORD009633,CUST8022,Shannon Davis,Keyboard,Accessories,,1974.48,2024-09-03,Central,Cash,24.64,joseph63@example.net
+ORD009634,CUST9691,Jaclyn Perez,Speaker,Electronics,8.0,1695.62,2024-09-07,East,Credit Card,29.64,christopherwhite@example.org
+ORD009635,CUST6486,Mark Gonzales,Smartwatch,Computing,6.0,1510.04,2024-09-29,South,Debit Card,32.52,valenciamichelle@example.com
+ORD009636,CUST3971,Kelly Sosa,USB Cable,Computing,9.0,284.84,2024-10-10,West,Bank Transfer,14.89,rubenroberson@example.org
+ORD009637,CUST7967,John Wilson,Monitor,Storage,3.0,230.0,2024-09-23,East,Credit Card,37.75,grantkimberly@example.com
+ORD009638,CUST3461,Shelly Edwards,Hard Drive,Accessories,4.0,1288.11,2024-09-20,North,Cash,6.22,michelle60@example.net
+ORD009639,CUST5940,Jessica Martin,Tablet,Accessories,1.0,1328.26,2024-09-13,Central,Credit Card,38.77,mmontes@example.net
+ORD009640,CUST5702,Dawn Callahan,Hard Drive,Audio,7.0,308.67,2024-09-22,Central,Cash,17.73,kcohen@example.net
+ORD009641,CUST6707,Evan Garza,Headphones,Computing,2.0,1710.26,2024-09-22,East,Credit Card,21.65,sjimenez@example.org
+ORD009642,CUST2702,John Mcfarland,Printer,Computing,1.0,1749.47,2024-09-17,East,Debit Card,31.13,jamesklein@example.net
+ORD009643,CUST5441,Melissa Li,Tablet,Computing,8.0,842.51,2024-09-17,south,PayPal,32.47,lori25@example.net
+ORD009644,CUST9179,Kyle Hayes,Router,Accessories,9.0,1221.73,2024-10-11,West,Bank Transfer,23.95,parkerdiana@example.net
+ORD009645,CUST7047,Caitlyn Salazar,Hard Drive,Electronics,4.0,1029.29,2024-09-18,North,Cash,47.21,michaelgomez@example.net
+ORD009646,CUST5348,Amy Harvey,Tablet,Computing,9.0,86.74,2024-10-03,South,Debit Card,43.62,nicole03@example.net
+ORD009647,CUST2251,Bryan Taylor,Monitor,Computing,3.0,195.37,2024-10-08,South,Cash,15.13,muellerjeffrey@example.net
+ORD009648,CUST1035,Steven Dougherty,Tablet,Storage,,1563.07,2024-09-22,north,PayPal,31.5,leah13@example.org
+ORD009649,CUST3435,Elijah Roberts PhD,Camera,Audio,5.0,984.8,2024-10-01,Central,Cash,37.44,michaelanderson@example.com
+ORD009650,CUST3401,Mary Solis,Speaker,Storage,2.0,1228.02,2024-10-12,South,PayPal,14.76,dorothy51@example.com
+ORD009651,CUST6247,Edwin Williams,Laptop,Electronics,,,2024-09-15,central,PayPal,5.83,jimmy19@example.org
+ORD009652,CUST3421,Nicholas Ford,Charger,Storage,6.0,769.16,2024-10-06,West,Cash,48.9,landerson@example.com
+ORD009653,CUST7399,Anthony Stark,USB Cable,Storage,5.0,74.34,2024-09-12,East,Debit Card,48.13,dancox@example.org
+ORD009654,CUST8318,Karen Avery,Charger,Computing,7.0,1577.22,2024-09-06,West,Credit Card,19.42,tsantos@example.org
+ORD009655,CUST8838,Jennifer Perez,Printer,Computing,4.0,945.38,2024-10-04,East,Debit Card,15.76,samantha66@example.org
+ORD009656,CUST2102,Carl Stewart,Monitor,Audio,7.0,291.58,2024-10-04,South,Debit Card,11.96,hudsonsandra@example.net
+ORD009657,CUST2854,Tamara Rivas,Monitor,Audio,9.0,57.8,2024-09-29,East,Debit Card,35.92,tasha11@example.com
+ORD009658,CUST8003,Brian Foster,Printer,Storage,2.0,50.75,2024-09-10,North,Cash,38.99,ryanlisa@example.com
+ORD009659,CUST5562,Jessica Melton,Headphones,Accessories,9.0,82.15,2024-10-12,North,Credit Card,23.92,elizabeth25@example.com
+ORD009660,CUST3370,Andrea Powell,Monitor,Accessories,2.0,323.56,2024-09-19,West,Credit Card,15.93,wwilson@example.net
+ORD009661,CUST2481,Amber Adams MD,Charger,Audio,7.0,475.22,2024-09-19,North,PayPal,25.19,bob85@example.com
+ORD009662,CUST6292,Melanie Burgess,Camera,Electronics,5.0,506.32,2024-09-22,West,Credit Card,28.24,davismichelle@example.net
+ORD009663,CUST3089,Martha Hartman,Speaker,Audio,4.0,1270.13,2024-10-13,Central,Debit Card,29.45,huffmanjames@example.com
+ORD009664,CUST3979,Deborah Taylor,Tablet,Storage,7.0,495.25,2024-09-05,Central,Cash,24.95,reedtimothy@example.org
+ORD009665,CUST7308,Steven Quinn,Tablet,Accessories,1.0,1353.12,2024-09-05,West,Credit Card,5.17,steven70@example.org
+ORD009666,CUST6777,Kayla Carter,Hard Drive,Storage,3.0,1649.51,2024-09-20,West,PayPal,26.23,wgarcia@example.org
+ORD009667,CUST6231,Jonathan Hansen,Printer,Electronics,2.0,779.41,2024-09-08,West,Credit Card,20.63,blankenshipbrenda@example.net
+ORD009668,CUST9097,Eileen Rodriguez MD,Mouse,Computing,2.0,1441.2,2024-10-10,East,Cash,30.05,reginaraymond@example.com
+ORD009669,CUST7944,Katherine Perry,Charger,Audio,5.0,222.58,2024-09-18,North,Debit Card,8.12,williamsjames@example.com
+ORD009670,CUST8885,Jill Stanton,Mouse,Computing,2.0,666.59,2024-09-10,East,Credit Card,44.56,alowery@example.com
+ORD009671,CUST7782,Grace Jackson,Keyboard,Accessories,3.0,1370.34,2024-09-17,east,Cash,44.39,edwinwarner@example.com
+ORD009672,CUST6463,Anna Owens,Mouse,Electronics,7.0,1864.65,2024-09-09,East,PayPal,30.39,juarezbrandy@example.net
+ORD009673,CUST3264,Christy White,Charger,Storage,2.0,1237.25,2024-09-07,Central,Debit Card,38.17,roy06@example.net
+ORD009674,CUST5028,James Ryan,Mouse,Audio,4.0,737.84,2024-09-30,Central,PayPal,24.71,stephanie99@example.org
+ORD009675,CUST7278,Jason Wood,Router,Accessories,2.0,638.35,2024-10-10,East,Bank Transfer,31.56,gregory42@example.com
+ORD009676,CUST7859,Jeanne Evans,Router,Electronics,8.0,792.82,2024-09-12,south,PayPal,32.8,elizabeth90@example.org
+ORD009677,CUST9144,Kelsey Peterson,Keyboard,Storage,6.0,1311.34,2024-10-08,East,PayPal,20.92,gballard@example.com
+ORD009678,CUST9826,Leslie Sellers,Router,Storage,8.0,664.74,2024-09-28,South,Credit Card,48.24,patriciabecker@example.com
+ORD009679,CUST9745,Dylan Delgado,Tablet,Accessories,6.0,,2024-09-20,South,Credit Card,32.12,joshua31@example.com
+ORD009680,CUST9070,William Curry,Keyboard,Storage,1.0,1521.85,2024-09-09,north,PayPal,49.57,jeffreyodom@example.org
+ORD009681,CUST9724,Jessica Hale,Tablet,Computing,9.0,487.74,2024-10-12,West,Cash,24.46,johnsonemily@example.net
+ORD009682,CUST9785,Robert White,Hard Drive,Computing,9.0,1437.55,2024-10-13,East,Bank Transfer,6.45,michellewilliams@example.org
+ORD009683,CUST4770,Cody Baxter,Headphones,Electronics,5.0,1526.72,2024-09-28,East,Credit Card,18.61,larryhancock@example.net
+ORD009684,CUST7301,Alexandra Smith,Tablet,Computing,7.0,1729.52,2024-10-02,East,Debit Card,34.29,vhunt@example.net
+ORD009685,CUST2369,Bradley Clark,Smartwatch,Accessories,3.0,63.35,2024-09-04,West,Cash,45.97,carlroberts@example.com
+ORD009686,CUST7911,Thomas Castaneda,Router,Electronics,2.0,241.69,2024-09-27,South,Credit Card,32.68,hannahjenkins@example.com
+ORD009687,CUST9633,Tony Powell,Headphones,Audio,8.0,1910.39,2024-09-24,East,Debit Card,26.23,rhonda44@example.org
+ORD009688,CUST4593,Annette Sims,Keyboard,Storage,3.0,265.54,2024-10-01,East,Debit Card,8.63,daniellarson@example.org
+ORD009689,CUST2429,Joshua Sanford,Smartphone,Computing,-2.0,983.92,2024-09-29,West,PayPal,11.51,yduran@example.org
+ORD009690,CUST4853,Julie Moore,Mouse,Audio,7.0,347.22,2024-09-10,Central,Bank Transfer,7.41,connieporter@example.net
+ORD009691,CUST6926,Mark Collins,Monitor,Storage,9.0,1626.78,2024-10-13,west,Credit Card,37.0,david60@example.org
+ORD009692,CUST1046,Christopher Tate,Tablet,Accessories,6.0,207.45,2024-10-02,West,PayPal,42.4,alexisfischer@example.org
+ORD009693,CUST4330,Calvin Brooks,Charger,Audio,2.0,185.85,2024-10-07,Central,PayPal,12.4,mooremonique@example.com
+ORD009694,CUST1281,Daisy Fletcher,Keyboard,Electronics,-2.0,1017.32,2024-10-02,North,Bank Transfer,19.64,derek94@example.net
+ORD009695,CUST6937,Allison Davis,Smartphone,Accessories,1.0,488.54,2024-10-04,West,Cash,26.56,williamhampton@example.net
+ORD009696,CUST8764,Megan Mccormick,Speaker,Computing,9.0,1328.52,2024-10-10,West,PayPal,11.43,rodriguezdarin@example.com
+ORD009697,CUST3188,Leonard Villa,Camera,Audio,4.0,1374.63,2024-09-23,East,Cash,23.73,frusso@example.org
+ORD009698,CUST2804,Mary Harrison,Monitor,Accessories,4.0,1178.71,2024-09-17,South,Bank Transfer,48.51,emily23@example.com
+ORD009699,CUST1976,Robert Ryan,Tablet,Accessories,4.0,1671.9,2024-09-30,South,PayPal,37.36,lyonsluis@example.com
+ORD009700,CUST6723,Nathan Hall,Camera,Audio,1.0,1399.53,2024-10-08,West,Credit Card,12.51,traciwhite@example.org
+ORD009701,CUST6912,Caitlin Flores,Printer,Computing,8.0,388.02,2024-09-13,South,Cash,9.45,hayesfrank@example.net
+ORD009702,CUST3283,Dawn Brooks,Smartphone,Accessories,9.0,171.55,2024-10-01,East,Bank Transfer,25.03,brianwoodard@example.net
+ORD009703,CUST5828,Robert Lewis,Hard Drive,Audio,9.0,1499.55,2024-09-23,West,Debit Card,49.46,maria40@example.net
+ORD009704,CUST8543,Kelli Myers,Printer,Accessories,9.0,1484.19,2024-10-01,West,PayPal,40.7,joshuayoder@example.net
+ORD009705,CUST3361,Kevin Jones,Mouse,Electronics,6.0,1703.03,2024-09-07,West,PayPal,18.19,rberry@example.net
+ORD009706,CUST7898,Lisa Horn,Hard Drive,Audio,,417.44,2024-09-24,East,PayPal,6.18,lewisphilip@example.com
+ORD009707,CUST4973,Frank Garcia,Charger,Audio,1.0,458.72,2024-09-18,south,Credit Card,23.51,michele69@example.org
+ORD009708,CUST4452,Jessica Wolfe,Mouse,Accessories,5.0,1160.11,2024-09-05,West,Credit Card,12.22,lunajennifer@example.net
+ORD009709,CUST4679,Emily Lucas,Speaker,Audio,6.0,324.74,2024-09-11,Central,Debit Card,13.11,wrightemily@example.com
+ORD009710,CUST1915,Audrey Schultz,Tablet,Electronics,8.0,603.92,2024-09-04,West,PayPal,12.3,robert76@example.org
+ORD009711,CUST3257,Derrick Taylor,Smartwatch,Computing,1.0,1627.85,2024-10-08,South,Bank Transfer,37.38,josephhawkins@example.org
+ORD009712,CUST2920,Debbie Brooks,Tablet,Electronics,8.0,679.07,2024-10-13,North,Credit Card,6.61,tammysingleton@example.com
+ORD009713,CUST3344,Lauren Gonzalez,Mouse,Audio,7.0,38.47,2024-10-08,North,Credit Card,30.41,loribenson@example.com
+ORD009714,CUST7184,Gina Davis,Charger,Audio,-2.0,1307.23,2024-09-16,North,Debit Card,38.86,parkertodd@example.net
+ORD009715,CUST1431,Kimberly Marquez,Charger,Accessories,7.0,374.27,2024-09-26,Central,Bank Transfer,12.04,reedjill@example.org
+ORD009716,CUST7958,Roger Sawyer,Laptop,Storage,4.0,404.52,2024-10-06,North,Cash,45.18,justin14@example.net
+ORD009717,CUST7089,Rebecca Johnson,Laptop,Storage,6.0,48.78,2024-09-19,East,Credit Card,8.52,shermanwendy@example.net
+ORD009718,CUST1886,Debra Chavez,Mouse,Computing,9.0,1162.81,2024-09-07,East,Bank Transfer,35.72,millerallison@example.org
+ORD009719,CUST2736,Julie Mcmillan,Headphones,Accessories,4.0,1130.81,2024-10-12,north,Cash,12.74,samantha61@example.net
+ORD009720,CUST2208,Alexander Brennan,Smartwatch,Electronics,2.0,207.32,2024-09-02,North,Credit Card,41.27,pmckenzie@example.org
+ORD009721,CUST8812,Jim Schmitt V,Laptop,Accessories,9.0,116.04,2024-09-23,South,Credit Card,30.71,agarner@example.org
+ORD009722,CUST3591,Tiffany Sutton PhD,Mouse,Accessories,1.0,989.81,2024-09-04,East,Bank Transfer,31.51,christopher37@example.com
+ORD009723,CUST1494,Amy Crawford,Router,Electronics,6.0,1566.07,2024-09-10,South,Credit Card,20.57,thomasriddle@example.net
+ORD009724,CUST3406,Tiffany Young,Printer,Accessories,7.0,,2024-10-12,South,Cash,17.75,kellymichael@example.org
+ORD009725,CUST6984,William Warren,Tablet,Audio,8.0,165.1,2024-09-26,North,Credit Card,25.85,donna31@example.org
+ORD009726,CUST3314,Greg Nelson,Tablet,Computing,4.0,1421.0,2024-09-28,South,PayPal,39.1,melissacollins@example.net
+ORD009727,CUST2294,Thomas Myers,Smartphone,Storage,1.0,395.82,2024-09-13,North,Cash,12.57,jason74@example.net
+ORD009728,CUST5014,Mariah Schwartz,Camera,Electronics,1.0,83.4,2024-09-24,North,Bank Transfer,41.73,brandonsweeney@example.com
+ORD009729,CUST2262,Ashley Holmes,USB Cable,Storage,1.0,680.18,2024-10-03,West,Bank Transfer,26.59,jshaw@example.com
+ORD009730,CUST1204,Patricia Decker,Hard Drive,Audio,3.0,1154.57,2024-09-23,East,Credit Card,25.35,orozcocarlos@example.org
+ORD009731,CUST7823,Darlene Hoffman,Smartphone,Storage,,1209.07,2024-10-03,Central,Cash,5.75,richardhowell@example.com
+ORD009732,CUST3452,Brandi Dennis,Headphones,Audio,6.0,113.61,2024-09-27,East,Bank Transfer,10.59,blackburncathy@example.com
+ORD009733,CUST3988,Marie Rodriguez,Smartwatch,Storage,7.0,1856.74,2024-09-17,Central,PayPal,24.44,catherinetorres@example.org
+ORD009734,CUST8696,Holly Eaton,Tablet,Computing,7.0,124.29,2024-09-15,West,Debit Card,49.16,woodpenny@example.org
+ORD009735,CUST3295,Danielle Wright,Laptop,Audio,2.0,446.9,2024-10-01,West,PayPal,16.26,hendersonmatthew@example.com
+ORD009736,CUST9641,Thomas Kennedy,Laptop,Electronics,6.0,874.08,2024-10-01,East,PayPal,5.46,moodyanita@example.com
+ORD009737,CUST5907,Kimberly Hernandez,Laptop,Electronics,,1892.16,2024-09-03,West,Cash,24.61,jefferybeck@example.com
+ORD009738,CUST8703,Susan Solomon,Camera,Accessories,-4.0,1982.6,2024-09-22,West,Credit Card,5.72,santoskim@example.org
+ORD009739,CUST7742,John Eaton,Headphones,Accessories,8.0,16.69,2024-09-29,north,Bank Transfer,20.13,gonzalezsamuel@example.org
+ORD009740,CUST6526,Amber Lindsey,Camera,Computing,8.0,461.43,2024-09-13,West,Credit Card,20.93,lisa47@example.com
+ORD009741,CUST8274,Susan Mcdonald,Printer,Storage,3.0,1010.67,2024-09-17,South,Cash,5.11,davidthompson@example.com
+ORD009742,CUST1216,Linda Young,Laptop,Storage,7.0,1393.67,2024-09-12,west,Cash,40.08,shawncastro@example.net
+ORD009743,CUST5698,Randall Bishop,Smartwatch,Audio,8.0,1318.97,2024-09-30,Central,Bank Transfer,46.08,phillipsstephen@example.com
+ORD009744,CUST2822,Melissa Navarro,Laptop,Computing,6.0,514.99,2024-09-11,East,PayPal,49.94,gavinsimmons@example.com
+ORD009745,CUST3554,Stephanie Bowman,Headphones,Audio,4.0,407.86,2024-09-14,Central,Cash,27.9,kathleen07@example.net
+ORD009746,CUST1983,Claire King,Keyboard,Electronics,8.0,44.31,2024-09-05,North,Bank Transfer,18.8,darrellglenn@example.net
+ORD009747,CUST1526,James Lyons,Camera,Electronics,4.0,1688.22,2024-09-06,west,PayPal,37.29,claudia53@example.org
+ORD009748,CUST3843,Eric Peterson,Router,Storage,6.0,767.52,2024-09-09,South,Debit Card,38.14,joseph31@example.net
+ORD009749,CUST9245,Andrew Aguilar,Router,Accessories,2.0,1730.84,2024-09-11,North,Debit Card,22.06,devans@example.com
+ORD009750,CUST3627,Caleb Brandt,Hard Drive,Accessories,2.0,658.22,2024-10-13,East,Cash,30.45,shelbynorton@example.net
+ORD009751,CUST1178,Sara Hill,Headphones,Electronics,4.0,1515.96,2024-09-20,West,Bank Transfer,41.98,christine07@example.org
+ORD009752,CUST7494,Johnny Patrick,Mouse,Audio,6.0,154.2,2024-09-15,East,Debit Card,13.51,webersarah@example.org
+ORD009753,CUST7940,Mary Cochran,Speaker,Storage,3.0,1625.89,2024-10-10,North,Credit Card,5.92,psuarez@example.net
+ORD009754,CUST8443,David Leach,Printer,Audio,3.0,1783.76,2024-09-20,South,Credit Card,29.29,hrobinson@example.org
+ORD009755,CUST5227,Adrian Freeman,Router,Accessories,6.0,541.51,2024-10-04,East,Bank Transfer,34.9,wintersbeverly@example.net
+ORD009756,CUST9222,David Walters,Mouse,Computing,8.0,297.45,2024-09-09,West,Credit Card,30.87,vanessameyer@example.net
+ORD009757,CUST6014,Rachel Kim,Mouse,Accessories,6.0,405.14,2024-10-02,Central,Cash,31.83,elizabethmills@example.com
+ORD009758,CUST4724,James Green,Laptop,Audio,8.0,1737.67,2024-10-10,Central,Debit Card,22.69,camachohayley@example.net
+ORD009759,CUST7941,Melissa Edwards,Hard Drive,Accessories,4.0,583.82,2024-09-27,east,Debit Card,34.32,michellebennett@example.net
+ORD009760,CUST3569,Kenneth Wright,Laptop,Accessories,5.0,475.0,2024-09-16,South,Bank Transfer,6.93,ehall@example.net
+ORD009761,CUST5453,Kathy Bradley,Smartwatch,Accessories,3.0,1958.09,2024-09-03,North,PayPal,11.8,williamsdavid@example.net
+ORD009762,CUST2506,Joshua Smith,Speaker,Accessories,7.0,1345.29,2024-09-19,West,Debit Card,25.02,beasleyjimmy@example.org
+ORD009763,CUST9544,Adrian Salazar,Keyboard,Storage,,1667.12,2024-09-28,East,PayPal,47.43,stonetammy@example.net
+ORD009764,CUST7185,James Harris,Keyboard,Electronics,6.0,1498.15,2024-09-20,West,PayPal,34.0,david19@example.com
+ORD009765,CUST3050,Kathleen Ortega,Mouse,Accessories,4.0,758.03,2024-09-23,south,Bank Transfer,20.99,joshuarandall@example.com
+ORD009766,CUST4471,Lisa Cunningham,Monitor,Accessories,7.0,1727.68,2024-10-04,Central,PayPal,25.61,hayesnicole@example.com
+ORD009767,CUST7560,Michael Wells,Printer,Storage,3.0,1182.92,2024-09-08,north,PayPal,43.05,xedwards@example.org
+ORD009768,CUST1917,Daniel Turner,Smartphone,Storage,6.0,1320.26,2024-10-05,Central,Bank Transfer,29.41,xwalsh@example.net
+ORD009769,CUST4586,Stephanie Hernandez,Laptop,Computing,4.0,662.93,2024-10-12,North,Bank Transfer,7.15,bgordon@example.net
+ORD009770,CUST7427,Donna Mccall,Tablet,Storage,5.0,1962.62,2024-09-01,central,Bank Transfer,23.76,phillipstracy@example.net
+ORD009771,CUST4009,Julie Allen,Laptop,Computing,,1711.52,2024-09-20,East,Bank Transfer,22.46,normanbrian@example.net
+ORD009772,CUST2264,James Austin,Laptop,Computing,7.0,309.85,2024-10-07,south,Bank Transfer,45.5,annneal@example.com
+ORD009773,CUST8674,James Kelly,Monitor,Accessories,7.0,420.48,2024-10-12,Central,Credit Card,18.74,dpowers@example.org
+ORD009774,CUST8821,Amy Day,Tablet,Audio,7.0,1501.18,2024-09-13,South,Cash,7.91,wrightjacob@example.org
+ORD009775,CUST6131,Marc James,Smartphone,Accessories,5.0,67.08,2024-09-23,Central,Debit Card,20.97,ubrown@example.net
+ORD009776,CUST7637,Crystal Anderson,Router,Electronics,,681.52,2024-09-15,West,Bank Transfer,6.98,paul96@example.org
+ORD009777,CUST7233,Timothy Davis,Camera,Computing,5.0,1072.51,2024-09-01,Central,PayPal,42.45,stephanie79@example.com
+ORD009778,CUST3700,Lisa Campbell,Laptop,Audio,5.0,422.53,2024-10-05,north,Debit Card,31.56,nataliecarpenter@example.com
+ORD009779,CUST1895,Bryan Hernandez,Router,Storage,3.0,1748.32,2024-09-17,west,Bank Transfer,26.12,alicia33@example.net
+ORD009780,CUST7086,Gina Thompson,Smartphone,Storage,,1780.3,2024-09-18,East,Credit Card,21.19,stephanie95@example.net
+ORD009781,CUST7950,Eric Wilson,Headphones,Storage,9.0,1914.37,2024-10-05,East,PayPal,23.79,crystal05@example.net
+ORD009782,CUST4190,Daniel Parker,Speaker,Audio,1.0,306.31,2024-09-01,east,Credit Card,40.45,mark04@example.org
+ORD009783,CUST5422,Mallory Foley,Smartphone,Storage,4.0,173.3,2024-09-11,South,Cash,13.1,mitchellsamantha@example.org
+ORD009784,CUST2776,Ashley Warren,Headphones,Storage,3.0,1119.28,2024-09-24,East,Cash,8.21,barkerrobert@example.com
+ORD009785,CUST2710,Heather Jackson,Headphones,Computing,4.0,1588.18,2024-09-16,Central,Bank Transfer,30.28,danny99@example.net
+ORD009786,CUST2274,April Sims,Monitor,Storage,2.0,,2024-09-01,west,Cash,43.65,andrew64@example.org
+ORD009787,CUST6942,Lisa Garrett,Charger,Audio,6.0,494.08,2024-09-07,North,Bank Transfer,30.3,bethclayton@example.com
+ORD009788,CUST6496,Anthony Washington,Speaker,Storage,6.0,1043.15,2024-10-14,East,Bank Transfer,40.83,jbrowning@example.net
+ORD009789,CUST1459,Deanna Saunders,Speaker,Accessories,7.0,972.39,2024-10-06,North,Cash,45.17,jasonjames@example.org
+ORD009790,CUST4924,Randy Smith,Keyboard,Computing,6.0,967.42,2024-09-20,South,Cash,8.46,johnsonemily@example.net
+ORD009791,CUST5623,John White,Tablet,Electronics,8.0,820.06,2024-09-01,South,Credit Card,31.51,william47@example.org
+ORD009792,CUST3666,Jorge Johnson,Tablet,Accessories,4.0,1458.47,2024-09-16,North,Credit Card,42.47,hoodnathan@example.com
+ORD009793,CUST9873,Brian Evans,Mouse,Electronics,2.0,1235.54,2024-09-18,Central,Credit Card,33.96,danielrice@example.org
+ORD009794,CUST2744,Gina Hayes,Keyboard,Audio,7.0,983.82,2024-09-24,north,PayPal,31.62,nhale@example.net
+ORD009795,CUST2070,Wayne Rodriguez,Router,Electronics,1.0,1445.86,2024-10-07,West,PayPal,40.46,nicholskatie@example.com
+ORD009796,CUST4471,Antonio Martin,Smartphone,Electronics,1.0,,2024-09-03,East,Debit Card,36.83,jennifersmith@example.com
+ORD009797,CUST1179,John Shelton,Tablet,Storage,5.0,1785.39,2024-09-14,Central,Bank Transfer,27.57,rdavis@example.org
+ORD009798,CUST6064,Emma Watts,Router,Computing,5.0,778.18,2024-10-12,North,Bank Transfer,6.98,parkercharles@example.com
+ORD009799,CUST4075,Erica Horton,Keyboard,Electronics,5.0,665.93,2024-09-24,West,PayPal,32.6,meganwong@example.org
+ORD009800,CUST4305,Austin Green,Mouse,Audio,3.0,1091.86,2024-09-25,North,PayPal,14.59,rmoore@example.net
+ORD009801,CUST1530,David Graves,Camera,Audio,6.0,552.48,2024-10-12,East,Bank Transfer,16.43,ashley94@example.net
+ORD009802,CUST4937,Donna Joyce,Smartwatch,Audio,2.0,549.17,2024-09-22,South,Debit Card,35.58,robleskaren@example.net
+ORD009803,CUST5410,Joshua Parrish,Keyboard,Storage,,170.49,2024-10-03,North,Cash,25.39,paulwhite@example.net
+ORD009804,CUST2393,Kevin Rice,Speaker,Accessories,8.0,,2024-09-04,West,Debit Card,37.26,karlathornton@example.net
+ORD009805,CUST1735,Sara Barnes,USB Cable,Storage,5.0,1826.85,2024-10-14,North,PayPal,22.67,dcole@example.net
+ORD009806,CUST8926,Tony Wolfe,Smartphone,Storage,6.0,1375.55,2024-09-07,East,PayPal,44.15,urichardson@example.org
+ORD009807,CUST1748,Mrs. Jacqueline Aguirre,Router,Electronics,2.0,1142.38,2024-09-12,West,Cash,24.22,bauermindy@example.org
+ORD009808,CUST1787,Stacy Johnson,Mouse,Computing,5.0,1428.18,2024-09-24,south,Cash,27.22,karla70@example.org
+ORD009809,CUST6154,Cody Cunningham,Keyboard,Audio,8.0,1933.43,2024-10-06,East,Debit Card,10.68,brittany35@example.net
+ORD009810,CUST2527,Jesse Cunningham,Printer,Computing,7.0,683.59,2024-10-07,North,Bank Transfer,27.66,jason17@example.com
+ORD009811,CUST6056,Cristina Fuentes,Charger,Accessories,9.0,870.48,2024-09-09,Central,Bank Transfer,15.79,castillopamela@example.net
+ORD009812,CUST1138,Bryan Archer,Camera,Computing,9.0,583.85,2024-09-27,North,Credit Card,39.33,mlong@example.net
+ORD009813,CUST6843,Lauren Cantrell,USB Cable,Computing,8.0,49.16,2024-09-23,South,Debit Card,37.13,pamelaacosta@example.net
+ORD009814,CUST5626,Melissa Jones,Tablet,Accessories,2.0,705.28,2024-10-05,North,PayPal,5.71,housemichael@example.org
+ORD009815,CUST7523,Gary Peters,Laptop,Accessories,4.0,158.08,2024-09-12,Central,Credit Card,27.22,nicholas34@example.com
+ORD009816,CUST9195,Edward Anderson,Headphones,Audio,4.0,1719.05,2024-09-18,South,Debit Card,7.04,gmcdonald@example.com
+ORD009817,CUST4192,Colleen Cervantes,Printer,Audio,8.0,1435.76,2024-09-24,south,Bank Transfer,30.62,karina63@example.net
+ORD009818,CUST6152,Mary Edwards,Hard Drive,Accessories,2.0,619.19,2024-09-20,North,Cash,45.57,kevinevans@example.net
+ORD009819,CUST7400,Daniel Schultz,Monitor,Accessories,9.0,666.63,2024-10-11,East,PayPal,44.02,salazarchristopher@example.net
+ORD009820,CUST6830,Stephen Ho,Smartwatch,Storage,2.0,1146.08,2024-10-13,South,Credit Card,15.97,esparzabethany@example.com
+ORD009821,CUST3122,Rachel Parker,Smartwatch,Audio,4.0,1599.29,2024-09-26,West,Cash,11.31,mariagreen@example.org
+ORD009822,CUST2595,Thomas Raymond,Smartphone,Audio,3.0,1441.91,2024-09-18,South,PayPal,40.6,woodardjonathan@example.org
+ORD009823,CUST6428,Keith Benton,Headphones,Storage,8.0,73.17,2024-09-22,West,Bank Transfer,29.58,rogerscarolyn@example.org
+ORD009824,CUST7672,Gregory Doyle,Headphones,Storage,1.0,1574.02,2024-09-13,east,Bank Transfer,24.07,reedleonard@example.org
+ORD009825,CUST9250,Anthony Park,Printer,Audio,7.0,1764.56,2024-09-08,Central,Bank Transfer,41.47,mkeith@example.org
+ORD009826,CUST2654,Nancy Hayes,Keyboard,Storage,7.0,194.33,2024-10-01,West,Debit Card,16.36,bsoto@example.com
+ORD009827,CUST9227,Joyce Davenport,Speaker,Audio,9.0,1543.79,2024-09-21,West,PayPal,15.11,tiffany09@example.com
+ORD009828,CUST3460,Dr. Kristin Hunter,Hard Drive,Electronics,8.0,515.42,2024-09-17,Central,Debit Card,32.54,psmith@example.org
+ORD009829,CUST1388,Ariel Hunt,USB Cable,Audio,6.0,360.63,2024-09-11,South,Bank Transfer,17.27,pattersonlauren@example.org
+ORD009830,CUST7260,Steven Williamson,Speaker,Storage,6.0,1095.04,2024-10-07,west,PayPal,24.21,alyssaewing@example.com
+ORD009831,CUST8814,Lisa Shannon,Hard Drive,Accessories,6.0,1112.49,2024-10-09,West,PayPal,25.47,jenningswendy@example.org
+ORD009832,CUST1612,Daniel Turner,Keyboard,Computing,,950.21,2024-10-01,Central,Bank Transfer,14.23,shelleycordova@example.org
+ORD009833,CUST5753,Linda Alvarado,Keyboard,Computing,1.0,1805.17,2024-10-12,South,Debit Card,7.78,kellymelissa@example.org
+ORD009834,CUST3641,Cathy Anderson,Smartwatch,Computing,2.0,495.36,2024-09-29,North,Credit Card,39.5,mcarlson@example.org
+ORD009835,CUST3482,Eugene Martinez,Laptop,Computing,6.0,,2024-10-02,West,Bank Transfer,40.26,tgarcia@example.org
+ORD009836,CUST8587,Tyrone Davis,Smartphone,Accessories,2.0,829.17,2024-09-29,East,Bank Transfer,31.93,whitemegan@example.net
+ORD009837,CUST2290,Deanna Butler,Printer,Computing,5.0,1749.57,2024-09-03,Central,Credit Card,11.69,bfoley@example.com
+ORD009838,CUST2528,Dana Ferguson,USB Cable,Electronics,1.0,279.5,2024-10-01,West,Credit Card,26.43,carlcarter@example.net
+ORD009839,CUST4794,Toni Barber,Monitor,Storage,1.0,180.49,2024-09-16,South,PayPal,13.01,bryan38@example.net
+ORD009840,CUST4533,Benjamin Mills,Camera,Audio,,1985.63,2024-09-14,East,Credit Card,44.66,gregorybishop@example.net
+ORD009841,CUST3307,Trevor Huerta,Charger,Accessories,,1161.16,2024-09-23,North,PayPal,36.38,ushelton@example.org
+ORD009842,CUST3638,Cindy Morris,Mouse,Computing,4.0,1825.28,2024-09-04,East,Credit Card,6.41,woodmarc@example.net
+ORD009843,CUST9218,Pamela Garner,Monitor,Computing,2.0,825.89,2024-09-25,West,Debit Card,5.07,wilsonkatherine@example.org
+ORD009844,CUST9459,Katherine Lara,Hard Drive,Computing,9.0,1214.91,2024-10-04,East,PayPal,49.27,ortizlori@example.org
+ORD009845,CUST9573,Douglas Marshall,Tablet,Storage,1.0,1393.06,2024-09-22,North,Debit Card,6.79,baldwineric@example.org
+ORD009846,CUST6593,Thomas Hull,Tablet,Accessories,3.0,1972.44,2024-10-09,South,Credit Card,43.96,tamara14@example.org
+ORD009847,CUST8331,Stephanie Holden,Camera,Electronics,7.0,239.66,2024-09-13,North,Debit Card,48.01,teresa11@example.com
+ORD009848,CUST3149,Danielle Smith,Printer,Audio,1.0,263.56,2024-10-13,North,Bank Transfer,18.86,anthony33@example.com
+ORD009849,CUST6554,Ruth Jenkins,Headphones,Electronics,1.0,1054.03,2024-10-06,Central,Credit Card,29.31,dfranco@example.org
+ORD009850,CUST5765,Nancy Johnson,Headphones,Electronics,6.0,126.7,2024-09-05,Central,PayPal,34.13,uwilliams@example.org
+ORD009851,CUST6903,Miss Nicole Sandoval,Printer,Computing,6.0,1459.31,2024-09-21,North,Credit Card,28.42,olivernancy@example.net
+ORD009852,CUST8059,Brian Stout,Headphones,Accessories,4.0,1981.65,2024-09-26,East,Cash,14.61,fgriffin@example.net
+ORD009853,CUST1655,Louis Hill,Smartphone,Computing,3.0,1625.88,2024-09-21,east,Bank Transfer,31.16,arichards@example.net
+ORD009854,CUST7350,Kathy Miller,Speaker,Audio,1.0,543.35,2024-09-24,North,PayPal,16.64,brianwallace@example.com
+ORD009855,CUST4917,Jose Jones,Smartwatch,Accessories,8.0,1602.32,2024-09-14,East,Credit Card,12.43,richardcarr@example.com
+ORD009856,CUST4421,Rhonda Jackson,USB Cable,Electronics,8.0,1261.7,2024-10-04,South,Bank Transfer,27.75,pamelabartlett@example.net
+ORD009857,CUST2228,Robert King,Smartwatch,Computing,7.0,252.92,2024-09-14,East,PayPal,21.74,nathan79@example.com
+ORD009858,CUST3496,Joseph Christensen,USB Cable,Electronics,4.0,1138.78,2024-09-26,east,Bank Transfer,6.23,awilliamson@example.net
+ORD009859,CUST9151,Stuart Deleon,Speaker,Audio,2.0,1795.19,2024-09-28,North,PayPal,47.74,randyschaefer@example.org
+ORD009860,CUST2595,Vanessa Miller,Smartwatch,Storage,7.0,591.2,2024-10-01,East,Bank Transfer,6.78,jmunoz@example.org
+ORD009861,CUST1244,Alicia Salazar,Laptop,Audio,8.0,1323.66,2024-09-20,East,PayPal,45.63,david95@example.net
+ORD009862,CUST3336,Natalie Browning,Smartphone,Accessories,5.0,98.45,2024-09-06,Central,PayPal,13.54,bobbywalker@example.org
+ORD009863,CUST6071,Ronald Jones,USB Cable,Storage,9.0,1671.07,2024-10-04,Central,Cash,11.38,huberscott@example.com
+ORD009864,CUST9964,Daniel Morgan,Smartwatch,Electronics,8.0,424.57,2024-09-17,East,PayPal,8.11,johnsonmargaret@example.com
+ORD009865,CUST2428,Lindsay Bridges,Hard Drive,Storage,4.0,1223.5,2024-10-12,East,Cash,24.16,bruce84@example.net
+ORD009866,CUST9174,David Anderson,Hard Drive,Computing,9.0,1055.99,2024-09-06,North,Credit Card,31.41,fstrickland@example.org
+ORD009867,CUST2541,Maria Maxwell,Speaker,Electronics,1.0,1103.48,2024-10-02,South,Credit Card,45.67,nblack@example.com
+ORD009868,CUST8451,Michael Horn,Hard Drive,Storage,9.0,519.4,2024-10-02,Central,Bank Transfer,40.27,kimberlyeverett@example.org
+ORD009869,CUST6139,Steven Mendoza,Router,Audio,1.0,1125.27,2024-09-21,West,Debit Card,12.18,jwest@example.org
+ORD009870,CUST3780,Patricia Patterson,Charger,Storage,5.0,1211.85,2024-09-01,East,Debit Card,12.55,brownemily@example.net
+ORD009871,CUST5843,Sara Garcia,Router,Accessories,5.0,860.1,2024-09-01,West,Credit Card,5.37,hansonsara@example.net
+ORD009872,CUST3645,Natasha Armstrong,Mouse,Electronics,8.0,1272.36,2024-09-28,North,Cash,35.95,gkelly@example.org
+ORD009873,CUST2116,Steven Jackson,Smartphone,Storage,5.0,396.07,2024-09-01,West,PayPal,5.79,rodriguezalejandro@example.com
+ORD009874,CUST5589,Susan Ramos,Monitor,Electronics,8.0,1032.98,2024-09-13,south,Bank Transfer,11.23,andrewstephens@example.com
+ORD009875,CUST6952,Christina Stephens,Hard Drive,Audio,1.0,1438.12,2024-09-14,South,PayPal,33.55,tanyamason@example.org
+ORD009876,CUST6789,Megan Rich,Hard Drive,Accessories,3.0,746.09,2024-09-10,North,PayPal,11.76,hinesandrew@example.com
+ORD009877,CUST2461,Dustin Potter,Smartwatch,Electronics,7.0,831.7,2024-09-18,Central,Debit Card,11.89,stephanielang@example.com
+ORD009878,CUST2165,Stephen Martin,Keyboard,Accessories,6.0,,2024-10-06,East,Credit Card,15.53,dflynn@example.org
+ORD009879,CUST3935,Samantha Stanley,Camera,Audio,5.0,1239.03,2024-09-27,West,Cash,22.34,mmiller@example.com
+ORD009880,CUST8548,Michael Barrera,Tablet,Electronics,,261.05,2024-09-12,North,Debit Card,5.35,kimberly61@example.net
+ORD009881,CUST5226,Lori Lambert,USB Cable,Audio,5.0,1009.59,2024-10-12,South,PayPal,38.57,tammylee@example.com
+ORD009882,CUST8753,Jody Diaz,Router,Audio,7.0,433.47,2024-09-17,South,PayPal,39.82,lauren24@example.org
+ORD009883,CUST5194,Charles Paul,Hard Drive,Accessories,3.0,401.14,2024-10-05,North,Credit Card,21.5,alicia22@example.net
+ORD009884,CUST8242,Emily Robinson,USB Cable,Audio,6.0,206.12,2024-10-07,North,Cash,40.92,mathewswilliam@example.com
+ORD009885,CUST3301,Victoria Harris,Camera,Audio,2.0,725.07,2024-09-06,North,Credit Card,17.81,kfriedman@example.net
+ORD009886,CUST3031,Noah Graham,Keyboard,Storage,1.0,1736.93,2024-09-01,West,Bank Transfer,49.36,paulyoung@example.org
+ORD009887,CUST8999,David Gonzalez,Laptop,Electronics,2.0,1216.14,2024-09-03,South,Bank Transfer,22.9,ybaldwin@example.org
+ORD009888,CUST1648,Noah Richardson,Charger,Audio,,1561.74,2024-09-21,North,Debit Card,35.1,lauren24@example.net
+ORD009889,CUST6955,Timothy White,Laptop,Computing,6.0,243.3,2024-10-03,East,Credit Card,19.51,sherri52@example.com
+ORD009890,CUST5696,Cynthia Silva,Monitor,Computing,5.0,637.61,2024-10-11,North,PayPal,25.29,cpalmer@example.net
+ORD009891,CUST7568,Michael Walker,Router,Storage,8.0,787.0,2024-09-23,north,Bank Transfer,34.03,foxbilly@example.net
+ORD009892,CUST7701,James Stuart,USB Cable,Audio,2.0,1722.25,2024-09-02,West,Debit Card,20.64,michaelroberson@example.com
+ORD009893,CUST3113,Jeff Johnson,Speaker,Storage,3.0,1334.16,2024-10-09,Central,Bank Transfer,34.55,lauragordon@example.net
+ORD009894,CUST8222,Sharon Williams,Printer,Computing,2.0,989.1,2024-10-06,South,Bank Transfer,11.57,bradleyreed@example.org
+ORD009895,CUST7008,Erik Brown,Hard Drive,Electronics,2.0,612.15,2024-09-22,north,Bank Transfer,26.77,taylorvillarreal@example.org
+ORD009896,CUST9396,Patricia Nelson,Hard Drive,Audio,4.0,1523.73,2024-10-01,West,Bank Transfer,17.28,christinathompson@example.org
+ORD009897,CUST6138,Tonya Massey,Printer,Storage,2.0,1778.42,2024-09-21,central,Credit Card,46.4,opennington@example.org
+ORD009898,CUST7122,Jason Wood,Router,Electronics,2.0,1081.03,2024-09-02,Central,PayPal,42.11,zoliver@example.net
+ORD009899,CUST2367,Brandon Alvarado,Laptop,Storage,3.0,102.15,2024-09-12,Central,Credit Card,26.93,brownrobert@example.com
+ORD009900,CUST7769,David Williams,Monitor,Electronics,1.0,555.34,2024-10-14,North,Debit Card,25.42,hodgescharles@example.com
+ORD009901,CUST9289,Ms. Christina Gibbs,Smartwatch,Electronics,5.0,1495.67,2024-10-05,North,Debit Card,42.53,salascrystal@example.net
+ORD009902,CUST8374,Mary Buck,Keyboard,Storage,4.0,784.99,2024-10-04,west,Debit Card,36.07,jacksonmisty@example.org
+ORD009903,CUST5306,Edward Murphy,Tablet,Computing,1.0,1257.81,2024-09-13,South,PayPal,35.75,amber47@example.org
+ORD009904,CUST1699,Amanda Collins DDS,Hard Drive,Storage,6.0,1056.64,2024-10-07,West,Credit Card,29.67,alexandraburnett@example.net
+ORD009905,CUST1934,Luke Robertson,Smartwatch,Accessories,7.0,1816.9,2024-09-18,Central,Debit Card,43.81,william36@example.net
+ORD009906,CUST5011,Alicia Joseph,Hard Drive,Audio,,625.08,2024-09-11,east,Credit Card,13.53,warnergary@example.org
+ORD009907,CUST1130,Melinda Adams,Speaker,Computing,3.0,900.97,2024-09-01,South,PayPal,43.78,robinsondonna@example.net
+ORD009908,CUST3532,Alexandra Smith DVM,Mouse,Computing,9.0,144.51,2024-09-02,West,PayPal,28.43,jmccarthy@example.org
+ORD009909,CUST2725,William Ray,Printer,Storage,3.0,1613.04,2024-10-02,South,Debit Card,32.96,theodoreadams@example.org
+ORD009910,CUST5762,Mr. Danny Benjamin,Monitor,Audio,,662.42,2024-10-10,East,Credit Card,48.31,kristin57@example.org
+ORD009911,CUST7157,David Lozano,Tablet,Accessories,5.0,1448.31,2024-10-04,Central,Cash,24.1,david10@example.com
+ORD009912,CUST3592,Eric Mccann,Laptop,Storage,7.0,22.0,2024-09-23,West,PayPal,35.06,vlindsey@example.net
+ORD009913,CUST7541,Tony Colon,Charger,Audio,1.0,1736.98,2024-10-01,South,Debit Card,28.5,richardrodriguez@example.net
+ORD009914,CUST2195,Sandra Mills,Router,Storage,3.0,1944.36,2024-09-10,South,PayPal,46.92,maria76@example.net
+ORD009915,CUST4654,Melissa Reynolds,Hard Drive,Audio,3.0,948.39,2024-09-14,North,Credit Card,26.94,warnerjustin@example.com
+ORD009916,CUST7360,Dr. Tyler Carpenter,Hard Drive,Computing,8.0,973.48,2024-09-05,central,Cash,16.53,kennethreed@example.org
+ORD009917,CUST8573,Kathryn Giles,Camera,Storage,3.0,1238.86,2024-09-18,West,Cash,26.72,lisawise@example.com
+ORD009918,CUST2531,Tracy Lopez,Smartwatch,Accessories,7.0,1950.61,2024-09-08,Central,Cash,46.25,guerrakevin@example.net
+ORD009919,CUST6716,Calvin Trujillo,Printer,Audio,9.0,1124.21,2024-09-24,North,Cash,27.53,shawn54@example.net
+ORD009920,CUST8632,Misty Stewart,Smartwatch,Accessories,8.0,162.52,2024-09-14,East,Bank Transfer,11.58,gary55@example.net
+ORD009921,CUST8675,Megan Johnson,Printer,Accessories,6.0,1137.29,2024-10-07,Central,Credit Card,29.37,zmartinez@example.com
+ORD009922,CUST9767,Judith Mitchell,Router,Storage,5.0,847.38,2024-10-03,North,Cash,22.44,aaron52@example.com
+ORD009923,CUST8616,Jim Moreno,Router,Audio,7.0,1525.53,2024-09-08,East,Credit Card,34.24,garciaapril@example.net
+ORD009924,CUST2787,Amanda Burgess MD,Printer,Electronics,9.0,617.81,2024-10-06,Central,Bank Transfer,15.86,nguyenalex@example.net
+ORD009925,CUST2406,Arthur Green,Charger,Accessories,6.0,1850.13,2024-09-05,East,Debit Card,19.5,geraldfrederick@example.net
+ORD009926,CUST3953,David Gregory,Hard Drive,Audio,2.0,1603.34,2024-09-07,West,Bank Transfer,28.25,keithross@example.net
+ORD009927,CUST2775,Debra Weiss,Camera,Computing,8.0,663.9,2024-09-27,South,PayPal,10.32,umoore@example.com
+ORD009928,CUST7503,Bridget Smith,USB Cable,Accessories,4.0,714.34,2024-09-06,east,Credit Card,14.47,michaelnorton@example.net
+ORD009929,CUST8096,Carol Cantrell,Tablet,Accessories,6.0,1043.34,2024-09-12,South,Debit Card,41.06,shawn63@example.com
+ORD009930,CUST4268,Mason Williams DVM,Hard Drive,Accessories,2.0,213.58,2024-09-10,West,Cash,47.26,lisa50@example.org
+ORD009931,CUST7578,Shannon Klein,Smartwatch,Computing,6.0,1385.18,2024-09-03,East,Debit Card,48.63,johnfloyd@example.net
+ORD009932,CUST6385,Nathaniel Hodges,Charger,Computing,,1224.54,2024-09-30,South,Bank Transfer,47.18,mdavid@example.com
+ORD009933,CUST2056,Mary Short,Mouse,Storage,1.0,648.3,2024-09-15,east,Cash,47.39,krowe@example.net
+ORD009934,CUST6198,Anthony Bush,Printer,Electronics,5.0,1281.87,2024-09-12,North,Bank Transfer,41.95,kgray@example.net
+ORD009935,CUST6610,Michelle Ward,Laptop,Storage,4.0,210.91,2024-10-09,East,PayPal,38.1,nicholemurphy@example.org
+ORD009936,CUST8967,Christopher Thomas,Monitor,Electronics,4.0,1904.86,2024-09-26,East,Cash,15.43,blake20@example.net
+ORD009937,CUST4483,Chad Henson,Keyboard,Accessories,1.0,148.86,2024-09-03,Central,Credit Card,24.88,wendy34@example.org
+ORD009938,CUST8802,Steven Mitchell,Headphones,Audio,9.0,668.41,2024-09-06,Central,Cash,22.91,sloanmargaret@example.net
+ORD009939,CUST2873,Tyler Fletcher,Smartwatch,Accessories,8.0,1941.53,2024-10-07,West,Debit Card,37.87,rodriguezelizabeth@example.org
+ORD009940,CUST5560,Tina Jackson,Speaker,Computing,-1.0,806.33,2024-09-27,West,Debit Card,26.39,hoganjohn@example.com
+ORD009941,CUST8447,Lisa Bryan,Hard Drive,Electronics,5.0,1773.02,2024-10-13,West,Cash,21.21,johnryan@example.com
+ORD009942,CUST1627,Dominic Clark,Mouse,Accessories,9.0,315.37,2024-09-03,South,Debit Card,41.63,brittany66@example.net
+ORD009943,CUST9930,Martha Wong,Smartwatch,Electronics,1.0,148.4,2024-09-27,west,Bank Transfer,38.75,rolson@example.net
+ORD009944,CUST3551,Michelle Miller,Headphones,Storage,3.0,230.6,2024-09-24,West,Credit Card,21.6,boothgail@example.net
+ORD009945,CUST8699,Patricia Sullivan,Monitor,Computing,4.0,1944.54,2024-10-13,Central,PayPal,23.87,whitepaula@example.org
+ORD009946,CUST3384,Briana Dixon,Printer,Computing,2.0,192.12,2024-10-05,East,Bank Transfer,45.19,kingholly@example.net
+ORD009947,CUST4497,Alexander Mann,Printer,Audio,9.0,1309.04,2024-09-18,West,PayPal,37.97,ujohnson@example.com
+ORD009948,CUST6245,Mary Vargas,Charger,Accessories,1.0,890.14,2024-10-08,West,Credit Card,36.05,adamsjohn@example.net
+ORD009949,CUST1513,Eddie Terry,Router,Computing,4.0,1723.81,2024-09-10,East,Cash,37.03,holly44@example.net
+ORD009950,CUST7230,James Hall,Camera,Audio,3.0,599.91,2024-09-23,Central,Debit Card,9.6,qmullins@example.com
+ORD009951,CUST2022,Molly Williams,Smartphone,Computing,9.0,73.35,2024-09-15,Central,Cash,30.36,deborahbaldwin@example.org
+ORD009952,CUST6922,David Ramos,Printer,Storage,3.0,1501.21,2024-09-06,east,Cash,18.1,nramos@example.net
+ORD009953,CUST8046,Daniel Moore,Headphones,Accessories,7.0,1184.09,2024-10-13,central,Credit Card,8.82,beanjason@example.org
+ORD009954,CUST8756,Theodore Lang,Hard Drive,Accessories,2.0,878.04,2024-09-09,Central,Bank Transfer,37.9,georgeschroeder@example.net
+ORD009955,CUST4496,Jessica Roberts,Tablet,Electronics,8.0,656.85,2024-10-06,North,Credit Card,18.7,grimesclifford@example.net
+ORD009956,CUST1886,Karen Adams,Router,Audio,2.0,1800.47,2024-09-21,South,Cash,18.95,qgarcia@example.org
+ORD009957,CUST4465,Joshua Rodriguez,Smartphone,Storage,9.0,257.64,2024-09-01,East,PayPal,33.79,joshua64@example.com
+ORD009958,CUST1375,Heather Chen,Charger,Electronics,9.0,296.44,2024-09-02,South,Credit Card,34.98,amandahansen@example.org
+ORD009959,CUST7929,Sandra Hines,Camera,Storage,9.0,45.41,2024-09-08,East,Bank Transfer,26.33,zacharyjohnson@example.org
+ORD009960,CUST5421,Jacqueline Miller,Printer,Electronics,6.0,159.96,2024-09-21,North,Credit Card,30.04,jessica97@example.net
+ORD009961,CUST5129,Brenda Hunt,Charger,Electronics,-7.0,1716.84,2024-10-01,East,Debit Card,43.2,hortonrose@example.com
+ORD009962,CUST3885,Tammy Franklin,Mouse,Accessories,4.0,1590.59,2024-10-13,East,Bank Transfer,9.82,oblanchard@example.com
+ORD009963,CUST2369,Kenneth Wilson,Laptop,Storage,2.0,219.19,2024-10-06,East,Debit Card,7.94,cooktammy@example.com
+ORD009964,CUST3322,Jason Rasmussen,Mouse,Audio,3.0,1563.14,2024-09-22,North,PayPal,34.53,reynoldsdaniel@example.net
+ORD009965,CUST2134,Anita Valdez,Headphones,Audio,3.0,1287.83,2024-09-13,Central,Cash,32.17,rebeccaramos@example.com
+ORD009966,CUST5487,Gregory Gillespie,Monitor,Electronics,1.0,784.76,2024-09-17,West,Debit Card,13.37,gallagherrobert@example.net
+ORD009967,CUST7636,Courtney Brown,Smartwatch,Electronics,3.0,183.05,2024-10-04,South,Debit Card,28.49,curtislopez@example.net
+ORD009968,CUST2338,Ian Wood,Tablet,Storage,4.0,1211.06,2024-10-07,South,Cash,38.56,flemingalexis@example.com
+ORD009969,CUST5887,Larry Ward,Smartphone,Accessories,4.0,1681.91,2024-09-25,South,PayPal,37.93,zimmermantami@example.com
+ORD009970,CUST8396,Catherine Hammond,Printer,Accessories,-3.0,850.68,2024-09-19,West,Cash,31.81,katrina17@example.net
+ORD009971,CUST7876,Dr. Erika Gutierrez,Printer,Storage,4.0,857.98,2024-09-04,Central,Debit Card,10.87,harriscrystal@example.org
+ORD009972,CUST9597,Jason Goodwin,Camera,Storage,4.0,1656.13,2024-10-10,North,Credit Card,18.68,nicoleyoung@example.com
+ORD009973,CUST4507,Charles Obrien,Router,Accessories,3.0,433.81,2024-09-26,East,Debit Card,23.26,parsonsjacqueline@example.net
+ORD009974,CUST5250,Sarah Bradley,Headphones,Electronics,5.0,358.17,2024-09-28,east,Cash,40.47,francochristopher@example.org
+ORD009975,CUST4015,Lisa Perry,Speaker,Accessories,3.0,,2024-10-01,Central,Bank Transfer,29.47,justin57@example.org
+ORD009976,CUST1880,Jill Shannon,Monitor,Computing,8.0,1318.42,2024-10-03,North,Bank Transfer,37.99,clarkdaniel@example.org
+ORD009977,CUST2514,Amanda Mccarthy,Charger,Computing,3.0,1825.65,2024-09-13,East,Cash,46.56,grahamrachel@example.net
+ORD009978,CUST8021,Brett Campos,Keyboard,Storage,3.0,679.15,2024-09-07,North,Bank Transfer,33.08,pooleamy@example.com
+ORD009979,CUST6603,Lynn Smith,Hard Drive,Computing,8.0,416.76,2024-10-07,Central,Cash,15.67,robertjones@example.com
+ORD009980,CUST5864,Daniel Wade,Speaker,Audio,1.0,866.79,2024-09-02,Central,Credit Card,11.28,zjohnson@example.net
+ORD009981,CUST3695,Michael Walker,Keyboard,Computing,4.0,777.43,2024-09-19,Central,Cash,5.02,acastillo@example.org
+ORD009982,CUST4253,Michelle Green,Headphones,Accessories,3.0,1877.17,2024-09-08,East,Credit Card,12.9,jasmine91@example.org
+ORD009983,CUST6722,Jeffrey Mathis,Laptop,Computing,1.0,1836.52,2024-10-12,North,Bank Transfer,17.11,eshaffer@example.com
+ORD009984,CUST7866,Richard Price,Speaker,Electronics,1.0,865.44,2024-10-11,South,PayPal,17.14,stephaniemoore@example.net
+ORD009985,CUST8890,Sonia Nash,Smartphone,Storage,7.0,834.38,2024-09-15,South,Bank Transfer,35.02,jennifer78@example.org
+ORD009986,CUST8790,James Sanford,USB Cable,Electronics,4.0,898.86,2024-09-27,East,Cash,11.76,floydjill@example.net
+ORD009987,CUST9773,Ernest Odonnell,Charger,Computing,5.0,1466.09,2024-09-26,west,Bank Transfer,24.6,bryan86@example.org
+ORD009988,CUST3632,Carol Moyer,Mouse,Electronics,,1107.31,2024-09-23,West,PayPal,5.22,lutzsusan@example.com
+ORD009989,CUST8156,Makayla Thomas,Printer,Audio,3.0,587.23,2024-09-25,Central,Bank Transfer,16.75,david56@example.com
+ORD009990,CUST6811,Kimberly Baker,Keyboard,Electronics,1.0,1541.15,2024-09-07,North,PayPal,6.85,ipadilla@example.com
+ORD009991,CUST7375,Misty Graves,Camera,Audio,4.0,1809.19,2024-10-14,South,Debit Card,36.93,morrisjoyce@example.org
+ORD009992,CUST1162,Steven James,Keyboard,Accessories,8.0,1440.02,2024-10-03,Central,Cash,20.94,hendersonkaitlyn@example.com
+ORD009993,CUST4253,Jimmy Lee,Router,Electronics,3.0,402.18,2024-09-02,East,Cash,26.6,millermichael@example.com
+ORD009994,CUST2274,April Lynn,Monitor,Computing,1.0,1586.87,2024-10-11,West,PayPal,39.27,richmondtiffany@example.com
+ORD009995,CUST3369,Andre Stevens,Keyboard,Accessories,4.0,1978.07,2024-09-08,east,Credit Card,43.83,katrinataylor@example.net
+ORD009996,CUST6304,Amy Sheppard,Speaker,Storage,9.0,1375.34,2024-10-07,North,PayPal,28.25,lstanley@example.com
+ORD009997,CUST6185,Jennifer Wilcox,USB Cable,Storage,8.0,499.86,2024-09-28,north,Debit Card,34.24,bjenkins@example.net
+ORD009998,CUST1232,Michael Peterson,Printer,Computing,3.0,27.0,2024-09-07,North,Cash,38.12,williamstanner@example.org
+ORD009999,CUST3465,Kim Simon,Router,Audio,4.0,780.64,2024-09-17,West,Cash,17.84,rossteresa@example.com
+ORD010000,CUST8514,Jacob Mays,Tablet,Electronics,5.0,948.97,2024-09-10,West,Bank Transfer,36.83,hinestyler@example.net
+ORD010001,CUST3178,Ian Jensen,Hard Drive,Electronics,2.0,1661.14,2024-10-04,South,Bank Transfer,7.61,rodriguezjenna@example.org
+ORD010002,CUST1393,Donald West,Speaker,Audio,5.0,778.48,2024-09-03,South,Bank Transfer,12.93,todd94@example.net
+ORD010003,CUST8156,Makayla Thomas,Printer,Audio,3.0,587.23,2024-09-25,Central,Bank Transfer,16.75,david56@example.com
+ORD010004,CUST9414,James Rose,Hard Drive,Accessories,1.0,1362.18,2024-09-18,North,PayPal,12.83,travis07@example.com
+ORD010005,CUST2629,Michele Griffin,USB Cable,Electronics,6.0,1414.74,2024-09-14,South,PayPal,16.82,olivia76@example.org
+ORD010006,CUST6984,William Warren,Tablet,Audio,8.0,165.1,2024-09-26,North,Credit Card,25.85,donna31@example.org
+ORD010007,CUST2541,Maria Maxwell,Speaker,Electronics,1.0,1103.48,2024-10-02,South,Credit Card,45.67,nblack@example.com
+ORD010008,CUST6716,Calvin Trujillo,Printer,Audio,9.0,1124.21,2024-09-24,North,Cash,27.53,shawn54@example.net
+ORD010009,CUST4593,Annette Sims,Keyboard,Storage,3.0,265.54,2024-10-01,East,Debit Card,8.63,daniellarson@example.org
+ORD010010,CUST2742,Timothy Smith,Speaker,Accessories,4.0,746.4,2024-10-13,North,PayPal,9.77,melissasantiago@example.org
+ORD010011,CUST5001,Jeremiah Cruz,Keyboard,Storage,4.0,1793.32,2024-10-06,Central,PayPal,30.38,markhudson@example.com
+ORD010012,CUST4077,Lori Navarro,Smartwatch,Computing,9.0,1422.27,2024-10-03,Central,Debit Card,42.25,josephwebb@example.com
+ORD010013,CUST9192,Lisa Burns,Charger,Computing,9.0,1726.95,2024-10-09,East,PayPal,49.78,rogertodd@example.org
+ORD010014,CUST6198,Anthony Bush,Printer,Electronics,5.0,1281.87,2024-09-12,North,Bank Transfer,41.95,kgray@example.net
+ORD010015,CUST4758,Cindy Zhang,Tablet,Audio,1.0,1731.81,2024-09-26,East,PayPal,19.16,mark22@example.com
+ORD010016,CUST8890,Sonia Nash,Smartphone,Storage,7.0,834.38,2024-09-15,South,Bank Transfer,35.02,jennifer78@example.org
+ORD010017,CUST1096,Michael Mitchell,Printer,Computing,5.0,1173.84,2024-09-02,West,Cash,34.94,kruegerbryan@example.net
+ORD010018,CUST3482,Eugene Martinez,Laptop,Computing,6.0,,2024-10-02,West,Bank Transfer,40.26,tgarcia@example.org
+ORD010019,CUST3988,Marie Rodriguez,Smartwatch,Storage,7.0,1856.74,2024-09-17,Central,PayPal,24.44,catherinetorres@example.org
+ORD010020,CUST6322,Joe Valdez,Router,Computing,7.0,1739.13,2024-09-11,east,Cash,27.53,uward@example.com
